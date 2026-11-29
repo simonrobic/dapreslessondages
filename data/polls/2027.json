@@ -3,8 +3,8 @@
  "date_premier_tour": "2027-04-18",
  "date_second_tour": "2027-05-02",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
- "source_revision": 241718263,
- "recupere_le": "2026-11-27",
+ "source_revision": 241778963,
+ "recupere_le": "2026-11-29",
  "licence": "CC BY-SA 4.0 — contributeurs de Wikipédia",
  "ajouts": {
   "fichier": "data/polls/2027-ajouts.json",
@@ -9348,10 +9348,6 @@
    "texte": "Olivier Faure est réélu premier secrétaire du Parti socialiste"
   },
   {
-   "date": "2025-07-02",
-   "texte": "L'Après, Debout !, Les Écologistes, Génération.s et le Parti socialiste lancent le Front populaire 2027"
-  },
-  {
    "date": "2025-09-08",
    "texte": "Le gouvernement Bayrou tombe après la non-confiance de l'Assemblée Nationale"
   },
@@ -9370,10 +9366,6 @@
   {
    "date": "2025-10-22",
    "texte": "Marine Tondelier annonce sa candidature à l'élection présidentielle de 2027 dans le cadre d'une primaire à gauche"
-  },
-  {
-   "date": "2025-11-15",
-   "texte": "Le Front Populaire 2027 annonce l'organisation d'une primaire prévue le 11 octobre 2026"
   },
   {
    "date": "2025-12-08",
