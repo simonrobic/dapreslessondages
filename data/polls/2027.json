@@ -3,8 +3,8 @@
  "date_premier_tour": "2027-04-18",
  "date_second_tour": "2027-05-02",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
- "source_revision": 241778963,
- "recupere_le": "2026-11-29",
+ "source_revision": 241804822,
+ "recupere_le": "2026-11-30",
  "licence": "CC BY-SA 4.0 — contributeurs de Wikipédia",
  "ajouts": {
   "fichier": "data/polls/2027-ajouts.json",
@@ -7697,6 +7697,118 @@
    },
    "section": "Octobre-décembre 2026",
    "total_brut": 100.5
+  },
+  {
+   "sondeur": "Cluster 17",
+   "debut": "2026-11-24",
+   "fin": "2026-11-26",
+   "echantillon": 1534,
+   "source": "https://www.politico.eu/article/sondage-exclusif-2027-lisnard-plus-fort-que-philippe/",
+   "scores": {
+    "Nathalie Arthaud": 0.5,
+    "Jean-Luc Mélenchon": 22.0,
+    "Fabien Roussel": 2.5,
+    "Marine Tondelier": 2.5,
+    "Raphaël Glucksmann": 13.0,
+    "Édouard Philippe": 15.5,
+    "Nicolas Dupont-Aignan": 3.5,
+    "Marine Le Pen": 35.0,
+    "Éric Zemmour": 5.5
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Cluster 17",
+   "debut": "2026-11-24",
+   "fin": "2026-11-26",
+   "echantillon": 1534,
+   "source": "https://www.politico.eu/article/sondage-exclusif-2027-lisnard-plus-fort-que-philippe/",
+   "scores": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 22.0,
+    "Fabien Roussel": 2.5,
+    "Marine Tondelier": 2.5,
+    "Raphaël Glucksmann": 15.0,
+    "David Lisnard": 18.0,
+    "Nicolas Dupont-Aignan": 3.0,
+    "Marine Le Pen": 33.0,
+    "Éric Zemmour": 3.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Cluster 17",
+   "debut": "2026-11-24",
+   "fin": "2026-11-26",
+   "echantillon": 1534,
+   "source": "https://www.politico.eu/article/sondage-exclusif-2027-lisnard-plus-fort-que-philippe/",
+   "scores": {
+    "Nathalie Arthaud": 0.5,
+    "Jean-Luc Mélenchon": 21.0,
+    "Fabien Roussel": 2.0,
+    "Marine Tondelier": 2.5,
+    "Raphaël Glucksmann": 11.0,
+    "Édouard Philippe": 12.0,
+    "David Lisnard": 14.0,
+    "Nicolas Dupont-Aignan": 3.0,
+    "Marine Le Pen": 31.0,
+    "Éric Zemmour": 3.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Cluster 17",
+   "debut": "2026-11-24",
+   "fin": "2026-11-26",
+   "echantillon": 1534,
+   "source": "https://www.politico.eu/article/sondage-exclusif-2027-lisnard-plus-fort-que-philippe/",
+   "scores": {
+    "Nathalie Arthaud": 0.5,
+    "Jean-Luc Mélenchon": 21.0,
+    "Fabien Roussel": 2.0,
+    "Marine Tondelier": 2.0,
+    "Raphaël Glucksmann": 10.0,
+    "Gabriel Attal": 2.5,
+    "Édouard Philippe": 8.5,
+    "Dominique de Villepin": 3.0,
+    "Bruno Retailleau": 5.5,
+    "David Lisnard": 11.0,
+    "Nicolas Dupont-Aignan": 2.5,
+    "Marine Le Pen": 29.0,
+    "Éric Zemmour": 2.5
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Cluster 17",
+   "debut": "2026-11-24",
+   "fin": "2026-11-26",
+   "echantillon": 1534,
+   "source": "https://www.politico.eu/article/sondage-exclusif-2027-lisnard-plus-fort-que-philippe/",
+   "scores": {
+    "Nathalie Arthaud": 0.5,
+    "Jean-Luc Mélenchon": 20.0,
+    "Fabien Roussel": 2.0,
+    "Marine Tondelier": 2.0,
+    "Raphaël Glucksmann": 9.0,
+    "Gabriel Attal": 2.5,
+    "Édouard Philippe": 8.0,
+    "Dominique de Villepin": 3.0,
+    "Bruno Retailleau": 5.0,
+    "David Lisnard": 10.0,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 28.5,
+    "Éric Zemmour": 2.0,
+    "Teddy Riner": 2.0,
+    "Natacha Polony": 2.0,
+    "François Asselineau": 1.5
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
   }
  ],
  "second_tour": [
@@ -9421,7 +9533,7 @@
   },
   {
    "date": "2026-11-20",
-   "texte": "Dominique de Villepin, président de La France Humaniste, officialise sa candidature"
+   "texte": "Dominique de Villepin, président de La France humaniste, officialise sa candidature"
   },
   {
    "date": "2026-11-21",
