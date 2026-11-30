@@ -3,7 +3,7 @@
  "date_premier_tour": "2027-04-18",
  "date_second_tour": "2027-05-02",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
- "source_revision": 241804822,
+ "source_revision": 241812377,
  "recupere_le": "2026-11-30",
  "licence": "CC BY-SA 4.0 — contributeurs de Wikipédia",
  "ajouts": {
@@ -7492,7 +7492,7 @@
    "sondeur": "YouGov",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
-   "echantillon": 952,
+   "echantillon": 626,
    "source": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
@@ -7515,7 +7515,7 @@
    "sondeur": "YouGov",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
-   "echantillon": 952,
+   "echantillon": 630,
    "source": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
@@ -7537,7 +7537,7 @@
    "sondeur": "YouGov",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
-   "echantillon": 952,
+   "echantillon": 640,
    "source": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
@@ -7559,7 +7559,7 @@
    "sondeur": "YouGov",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
-   "echantillon": 952,
+   "echantillon": 590,
    "source": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
@@ -7578,7 +7578,7 @@
    "sondeur": "YouGov",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
-   "echantillon": 952,
+   "echantillon": 644,
    "source": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
@@ -7703,7 +7703,7 @@
    "debut": "2026-11-24",
    "fin": "2026-11-26",
    "echantillon": 1534,
-   "source": "https://www.politico.eu/article/sondage-exclusif-2027-lisnard-plus-fort-que-philippe/",
+   "source": "https://cluster17.com/wp-content/uploads/2026/11/Sondage_Cluster17_ITV_P2027-_Politico_Novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 22.0,
@@ -7723,7 +7723,7 @@
    "debut": "2026-11-24",
    "fin": "2026-11-26",
    "echantillon": 1534,
-   "source": "https://www.politico.eu/article/sondage-exclusif-2027-lisnard-plus-fort-que-philippe/",
+   "source": "https://cluster17.com/wp-content/uploads/2026/11/Sondage_Cluster17_ITV_P2027-_Politico_Novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 22.0,
@@ -7743,7 +7743,7 @@
    "debut": "2026-11-24",
    "fin": "2026-11-26",
    "echantillon": 1534,
-   "source": "https://www.politico.eu/article/sondage-exclusif-2027-lisnard-plus-fort-que-philippe/",
+   "source": "https://cluster17.com/wp-content/uploads/2026/11/Sondage_Cluster17_ITV_P2027-_Politico_Novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 21.0,
@@ -7764,7 +7764,7 @@
    "debut": "2026-11-24",
    "fin": "2026-11-26",
    "echantillon": 1534,
-   "source": "https://www.politico.eu/article/sondage-exclusif-2027-lisnard-plus-fort-que-philippe/",
+   "source": "https://cluster17.com/wp-content/uploads/2026/11/Sondage_Cluster17_ITV_P2027-_Politico_Novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 21.0,
@@ -7788,7 +7788,7 @@
    "debut": "2026-11-24",
    "fin": "2026-11-26",
    "echantillon": 1534,
-   "source": "https://www.politico.eu/article/sondage-exclusif-2027-lisnard-plus-fort-que-philippe/",
+   "source": "https://cluster17.com/wp-content/uploads/2026/11/Sondage_Cluster17_ITV_P2027-_Politico_Novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 20.0,
@@ -9311,7 +9311,7 @@
    "sondeur": "YouGov",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
-   "echantillon": 952,
+   "echantillon": 542,
    "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Gabriel Attal": 45.0,
@@ -9324,7 +9324,7 @@
    "sondeur": "YouGov",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
-   "echantillon": 952,
+   "echantillon": 569,
    "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Raphaël Glucksmann": 42.0,
@@ -9337,7 +9337,7 @@
    "sondeur": "YouGov",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
-   "echantillon": 952,
+   "echantillon": 516,
    "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Jean-Luc Mélenchon": 37.0,
@@ -9350,7 +9350,7 @@
    "sondeur": "YouGov",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
-   "echantillon": 952,
+   "echantillon": 552,
    "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Édouard Philippe": 46.0,
@@ -9363,7 +9363,7 @@
    "sondeur": "YouGov",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
-   "echantillon": 952,
+   "echantillon": 395,
    "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Jean-Luc Mélenchon": 39.0,
@@ -9376,7 +9376,7 @@
    "sondeur": "Harris",
    "debut": "2026-11-18",
    "fin": "2026-11-19",
-   "echantillon": 2088,
+   "echantillon": 1208,
    "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf",
    "scores": {
     "Jean-Luc Mélenchon": 35.0,
