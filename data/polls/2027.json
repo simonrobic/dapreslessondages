@@ -3,8 +3,8 @@
  "date_premier_tour": "2027-04-18",
  "date_second_tour": "2027-05-02",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
- "source_revision": 241817793,
- "recupere_le": "2026-12-01",
+ "source_revision": 241859474,
+ "recupere_le": "2026-12-02",
  "licence": "CC BY-SA 4.0 — contributeurs de Wikipédia",
  "ajouts": {
   "fichier": "data/polls/2027-ajouts.json",
@@ -7222,7 +7222,7 @@
    "sondeur": "Elabe",
    "debut": "2026-11-12",
    "fin": "2026-11-13",
-   "echantillon": 1050,
+   "echantillon": 1500,
    "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
@@ -7244,7 +7244,7 @@
    "sondeur": "Elabe",
    "debut": "2026-11-12",
    "fin": "2026-11-13",
-   "echantillon": 1028,
+   "echantillon": 1500,
    "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
@@ -7266,7 +7266,7 @@
    "sondeur": "Elabe",
    "debut": "2026-11-12",
    "fin": "2026-11-13",
-   "echantillon": 1046,
+   "echantillon": 1500,
    "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
@@ -7288,7 +7288,7 @@
    "sondeur": "Elabe",
    "debut": "2026-11-12",
    "fin": "2026-11-13",
-   "echantillon": 1046,
+   "echantillon": 1500,
    "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
@@ -7310,7 +7310,7 @@
    "sondeur": "Elabe",
    "debut": "2026-11-12",
    "fin": "2026-11-13",
-   "echantillon": 1048,
+   "echantillon": 1500,
    "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
@@ -7331,7 +7331,7 @@
    "sondeur": "Elabe",
    "debut": "2026-11-12",
    "fin": "2026-11-13",
-   "echantillon": 1076,
+   "echantillon": 1500,
    "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
@@ -7492,7 +7492,7 @@
    "sondeur": "YouGov",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
-   "echantillon": 626,
+   "echantillon": 952,
    "source": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
@@ -7515,7 +7515,7 @@
    "sondeur": "YouGov",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
-   "echantillon": 630,
+   "echantillon": 952,
    "source": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
@@ -7537,7 +7537,7 @@
    "sondeur": "YouGov",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
-   "echantillon": 640,
+   "echantillon": 952,
    "source": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
@@ -7559,7 +7559,7 @@
    "sondeur": "YouGov",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
-   "echantillon": 590,
+   "echantillon": 952,
    "source": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
@@ -7578,7 +7578,7 @@
    "sondeur": "YouGov",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
-   "echantillon": 644,
+   "echantillon": 952,
    "source": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
@@ -7673,7 +7673,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "OpinonWay",
+   "sondeur": "OpinionWay",
    "debut": "2026-11-25",
    "fin": "2026-11-26",
    "echantillon": 912,
@@ -7703,7 +7703,7 @@
    "debut": "2026-11-24",
    "fin": "2026-11-26",
    "echantillon": 1534,
-   "source": "https://cluster17.com/wp-content/uploads/2026/11/Sondage_Cluster17_ITV_P2027-_Politico_Novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 22.0,
@@ -7723,7 +7723,7 @@
    "debut": "2026-11-24",
    "fin": "2026-11-26",
    "echantillon": 1534,
-   "source": "https://cluster17.com/wp-content/uploads/2026/11/Sondage_Cluster17_ITV_P2027-_Politico_Novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 22.0,
@@ -7743,7 +7743,7 @@
    "debut": "2026-11-24",
    "fin": "2026-11-26",
    "echantillon": 1534,
-   "source": "https://cluster17.com/wp-content/uploads/2026/11/Sondage_Cluster17_ITV_P2027-_Politico_Novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 21.0,
@@ -7764,7 +7764,7 @@
    "debut": "2026-11-24",
    "fin": "2026-11-26",
    "echantillon": 1534,
-   "source": "https://cluster17.com/wp-content/uploads/2026/11/Sondage_Cluster17_ITV_P2027-_Politico_Novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 21.0,
@@ -7788,7 +7788,7 @@
    "debut": "2026-11-24",
    "fin": "2026-11-26",
    "echantillon": 1534,
-   "source": "https://cluster17.com/wp-content/uploads/2026/11/Sondage_Cluster17_ITV_P2027-_Politico_Novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 20.0,
@@ -7806,6 +7806,155 @@
     "Teddy Riner": 2.0,
     "Natacha Polony": 2.0,
     "François Asselineau": 1.5
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop",
+   "debut": "2026-11-27",
+   "fin": "2026-11-30",
+   "echantillon": 1694,
+   "source": "https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf",
+   "scores": {
+    "Nathalie Arthaud": 0.5,
+    "Jean-Luc Mélenchon": 17.0,
+    "Fabien Roussel": 1.5,
+    "Marine Tondelier": 2.0,
+    "Raphaël Glucksmann": 8.0,
+    "Gabriel Attal": 3.0,
+    "Édouard Philippe": 8.0,
+    "Dominique de Villepin": 2.0,
+    "Bruno Retailleau": 3.0,
+    "David Lisnard": 15.0,
+    "Nicolas Dupont-Aignan": 1.5,
+    "Marine Le Pen": 34.0,
+    "Éric Zemmour": 2.0,
+    "Karim Bouamrane": 0.0,
+    "Natacha Polony": 1.0,
+    "Teddy Riner": 1.5
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop",
+   "debut": "2026-11-27",
+   "fin": "2026-11-30",
+   "echantillon": 1694,
+   "source": "https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf",
+   "scores": {
+    "Nathalie Arthaud": 0.5,
+    "Jean-Luc Mélenchon": 17.5,
+    "Fabien Roussel": 2.0,
+    "Marine Tondelier": 2.0,
+    "Raphaël Glucksmann": 8.0,
+    "Gabriel Attal": 3.5,
+    "Édouard Philippe": 8.0,
+    "Dominique de Villepin": 2.0,
+    "Bruno Retailleau": 3.0,
+    "David Lisnard": 15.0,
+    "Nicolas Dupont-Aignan": 1.5,
+    "Marine Le Pen": 35.0,
+    "Éric Zemmour": 2.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop",
+   "debut": "2026-11-27",
+   "fin": "2026-11-30",
+   "echantillon": 1694,
+   "source": "https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf",
+   "scores": {
+    "Nathalie Arthaud": 0.5,
+    "Jean-Luc Mélenchon": 17.5,
+    "Fabien Roussel": 2.0,
+    "Marine Tondelier": 2.5,
+    "Raphaël Glucksmann": 9.5,
+    "Édouard Philippe": 10.0,
+    "Dominique de Villepin": 2.0,
+    "David Lisnard": 16.5,
+    "Nicolas Dupont-Aignan": 1.5,
+    "Marine Le Pen": 36.0,
+    "Éric Zemmour": 2.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop",
+   "debut": "2026-11-27",
+   "fin": "2026-11-30",
+   "echantillon": 1694,
+   "source": "https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf",
+   "scores": {
+    "Nathalie Arthaud": 1.5,
+    "Jean-Luc Mélenchon": 20.0,
+    "Fabien Roussel": 3.5,
+    "Raphaël Glucksmann": 16.0,
+    "Gabriel Attal": 13.0,
+    "Nicolas Dupont-Aignan": 3.0,
+    "Marine Le Pen": 39.0,
+    "Éric Zemmour": 4.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop",
+   "debut": "2026-11-27",
+   "fin": "2026-11-30",
+   "echantillon": 1694,
+   "source": "https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf",
+   "scores": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 20.0,
+    "Fabien Roussel": 3.0,
+    "Raphaël Glucksmann": 13.0,
+    "Édouard Philippe": 19.0,
+    "Nicolas Dupont-Aignan": 3.5,
+    "Marine Le Pen": 36.0,
+    "Éric Zemmour": 4.5
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop",
+   "debut": "2026-11-27",
+   "fin": "2026-11-30",
+   "echantillon": 1694,
+   "source": "https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf",
+   "scores": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 21.0,
+    "Fabien Roussel": 3.5,
+    "Raphaël Glucksmann": 17.0,
+    "Bruno Retailleau": 13.0,
+    "Nicolas Dupont-Aignan": 3.5,
+    "Marine Le Pen": 37.0,
+    "Éric Zemmour": 4.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop",
+   "debut": "2026-11-27",
+   "fin": "2026-11-30",
+   "echantillon": 1694,
+   "source": "https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf",
+   "scores": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 20.0,
+    "Fabien Roussel": 3.0,
+    "Raphaël Glucksmann": 14.0,
+    "David Lisnard": 22.0,
+    "Nicolas Dupont-Aignan": 2.5,
+    "Marine Le Pen": 34.0,
+    "Éric Zemmour": 3.5
    },
    "section": "Octobre-décembre 2026",
    "total_brut": 100.0
@@ -9272,7 +9421,7 @@
    "sondeur": "Elabe",
    "debut": "2026-11-12",
    "fin": "2026-11-13",
-   "echantillon": 952,
+   "echantillon": 1500,
    "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
    "scores": {
     "Raphaël Glucksmann": 45.0,
@@ -9285,7 +9434,7 @@
    "sondeur": "Elabe",
    "debut": "2026-11-12",
    "fin": "2026-11-13",
-   "echantillon": 847,
+   "echantillon": 1500,
    "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
    "scores": {
     "Jean-Luc Mélenchon": 31.5,
@@ -9298,7 +9447,7 @@
    "sondeur": "Elabe",
    "debut": "2026-11-12",
    "fin": "2026-11-13",
-   "echantillon": 918,
+   "echantillon": 1500,
    "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
    "scores": {
     "Édouard Philippe": 45.0,
@@ -9311,7 +9460,7 @@
    "sondeur": "YouGov",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
-   "echantillon": 542,
+   "echantillon": 952,
    "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Gabriel Attal": 45.0,
@@ -9324,7 +9473,7 @@
    "sondeur": "YouGov",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
-   "echantillon": 569,
+   "echantillon": 952,
    "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Raphaël Glucksmann": 42.0,
@@ -9337,7 +9486,7 @@
    "sondeur": "YouGov",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
-   "echantillon": 516,
+   "echantillon": 952,
    "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Jean-Luc Mélenchon": 37.0,
@@ -9350,7 +9499,7 @@
    "sondeur": "YouGov",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
-   "echantillon": 552,
+   "echantillon": 952,
    "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Édouard Philippe": 46.0,
@@ -9363,7 +9512,7 @@
    "sondeur": "YouGov",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
-   "echantillon": 395,
+   "echantillon": 952,
    "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Jean-Luc Mélenchon": 39.0,
@@ -9435,6 +9584,84 @@
     "Marine Le Pen": 59.0
    },
    "section": "Hypothèse Philippe – Le Pen",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop",
+   "debut": "2026-11-27",
+   "fin": "2026-11-30",
+   "echantillon": 1694,
+   "source": "https://www.sudradio.fr/sud-radio/exclusif-presidentielle-2027-lisnard-au-second-tour-en-cas-de-candidature-unique-droite-centre",
+   "scores": {
+    "Gabriel Attal": 40.0,
+    "Marine Le Pen": 60.0
+   },
+   "section": "Hypothèse Attal – Le Pen",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop",
+   "debut": "2026-11-27",
+   "fin": "2026-11-30",
+   "echantillon": 1694,
+   "source": "https://www.sudradio.fr/sud-radio/exclusif-presidentielle-2027-lisnard-au-second-tour-en-cas-de-candidature-unique-droite-centre",
+   "scores": {
+    "Raphaël Glucksmann": 41.0,
+    "Marine Le Pen": 59.0
+   },
+   "section": "Hypothèse Glucksmann – Le Pen",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop",
+   "debut": "2026-11-27",
+   "fin": "2026-11-30",
+   "echantillon": 1694,
+   "source": "https://www.sudradio.fr/sud-radio/exclusif-presidentielle-2027-lisnard-au-second-tour-en-cas-de-candidature-unique-droite-centre",
+   "scores": {
+    "David Lisnard": 47.0,
+    "Marine Le Pen": 53.0
+   },
+   "section": "Hypothèse Lisnard – Le Pen",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop",
+   "debut": "2026-11-27",
+   "fin": "2026-11-30",
+   "echantillon": 1694,
+   "source": "https://www.sudradio.fr/sud-radio/exclusif-presidentielle-2027-lisnard-au-second-tour-en-cas-de-candidature-unique-droite-centre",
+   "scores": {
+    "Jean-Luc Mélenchon": 32.0,
+    "Marine Le Pen": 68.0
+   },
+   "section": "Hypothèse Mélenchon – Le Pen",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop",
+   "debut": "2026-11-27",
+   "fin": "2026-11-30",
+   "echantillon": 1694,
+   "source": "https://www.sudradio.fr/sud-radio/exclusif-presidentielle-2027-lisnard-au-second-tour-en-cas-de-candidature-unique-droite-centre",
+   "scores": {
+    "Édouard Philippe": 43.0,
+    "Marine Le Pen": 57.0
+   },
+   "section": "Hypothèse Philippe – Le Pen",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop",
+   "debut": "2026-11-27",
+   "fin": "2026-11-30",
+   "echantillon": 1694,
+   "source": "https://www.sudradio.fr/sud-radio/exclusif-presidentielle-2027-lisnard-au-second-tour-en-cas-de-candidature-unique-droite-centre",
+   "scores": {
+    "Bruno Retailleau": 39.0,
+    "Marine Le Pen": 61.0
+   },
+   "section": "Hypothèse Retailleau – Le Pen",
    "total_brut": 100.0
   }
  ],
