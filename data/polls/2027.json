@@ -3,8 +3,8 @@
  "date_premier_tour": "2027-04-18",
  "date_second_tour": "2027-05-02",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
- "source_revision": 241859474,
- "recupere_le": "2026-12-02",
+ "source_revision": 241888037,
+ "recupere_le": "2026-12-03",
  "licence": "CC BY-SA 4.0 — contributeurs de Wikipédia",
  "ajouts": {
   "fichier": "data/polls/2027-ajouts.json",
@@ -413,7 +413,7 @@
    "debut": "2023-10-24",
    "fin": "2023-10-25",
    "echantillon": 1084,
-   "source": "https://www.lefigaro.fr/politique/presidentielle-2027-marine-le-pen-s-echappe-jean-luc-melenchon-recule-20231030",
+   "source": "https://www.ifopgroup.com/wp-content/uploads/2023/10/119940-rapport.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
@@ -436,7 +436,7 @@
    "debut": "2023-10-24",
    "fin": "2023-10-25",
    "echantillon": 1084,
-   "source": "https://www.lefigaro.fr/politique/presidentielle-2027-marine-le-pen-s-echappe-jean-luc-melenchon-recule-20231030",
+   "source": "https://www.ifopgroup.com/wp-content/uploads/2023/10/119940-rapport.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 1.0,
@@ -459,7 +459,7 @@
    "debut": "2023-10-24",
    "fin": "2023-10-25",
    "echantillon": 1084,
-   "source": "https://www.lefigaro.fr/politique/presidentielle-2027-marine-le-pen-s-echappe-jean-luc-melenchon-recule-20231030",
+   "source": "https://www.ifopgroup.com/wp-content/uploads/2023/10/119940-rapport.pdf",
    "scores": {
     "Nathalie Arthaud": 1.5,
     "Philippe Poutou": 1.0,
@@ -482,7 +482,7 @@
    "debut": "2023-10-24",
    "fin": "2023-10-25",
    "echantillon": 1084,
-   "source": "https://www.lefigaro.fr/politique/presidentielle-2027-marine-le-pen-s-echappe-jean-luc-melenchon-recule-20231030",
+   "source": "https://www.ifopgroup.com/wp-content/uploads/2023/10/119940-rapport.pdf",
    "scores": {
     "Nathalie Arthaud": 1.5,
     "Philippe Poutou": 1.5,
@@ -505,7 +505,7 @@
    "debut": "2023-10-24",
    "fin": "2023-10-25",
    "echantillon": 1084,
-   "source": "https://www.lefigaro.fr/politique/presidentielle-2027-marine-le-pen-s-echappe-jean-luc-melenchon-recule-20231030",
+   "source": "https://www.ifopgroup.com/wp-content/uploads/2023/10/119940-rapport.pdf",
    "scores": {
     "Nathalie Arthaud": 1.5,
     "Philippe Poutou": 2.0,
@@ -7677,6 +7677,31 @@
    "debut": "2026-11-25",
    "fin": "2026-11-26",
    "echantillon": 912,
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf",
+   "scores": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 16.0,
+    "Fabien Roussel": 2.0,
+    "Marine Tondelier": 2.0,
+    "Raphaël Glucksmann": 10.0,
+    "Gabriel Attal": 5.0,
+    "Édouard Philippe": 7.0,
+    "Dominique de Villepin": 3.0,
+    "Bruno Retailleau": 4.0,
+    "David Lisnard": 11.0,
+    "Nicolas Dupont-Aignan": 1.0,
+    "Marine Le Pen": 33.0,
+    "Éric Zemmour": 3.0,
+    "Teddy Riner": 2.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "OpinionWay",
+   "debut": "2026-11-25",
+   "fin": "2026-11-26",
+   "echantillon": 912,
    "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
@@ -7803,9 +7828,9 @@
     "Nicolas Dupont-Aignan": 2.0,
     "Marine Le Pen": 28.5,
     "Éric Zemmour": 2.0,
-    "Teddy Riner": 2.0,
+    "François Asselineau": 1.5,
     "Natacha Polony": 2.0,
-    "François Asselineau": 1.5
+    "Teddy Riner": 2.0
    },
    "section": "Octobre-décembre 2026",
    "total_brut": 100.0
@@ -7815,7 +7840,7 @@
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
-   "source": "https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 17.0,
@@ -7842,7 +7867,7 @@
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
-   "source": "https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 17.5,
@@ -7866,7 +7891,7 @@
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
-   "source": "https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 17.5,
@@ -7888,7 +7913,7 @@
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
-   "source": "https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.5,
     "Jean-Luc Mélenchon": 20.0,
@@ -7907,7 +7932,7 @@
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
-   "source": "https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 20.0,
@@ -7926,7 +7951,7 @@
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
-   "source": "https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 21.0,
@@ -7945,7 +7970,7 @@
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
-   "source": "https://www.ifopgroup.com/wp-content/uploads/2026/12/122961-resultats-ensemble.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 20.0,
@@ -9591,7 +9616,7 @@
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
-   "source": "https://www.sudradio.fr/sud-radio/exclusif-presidentielle-2027-lisnard-au-second-tour-en-cas-de-candidature-unique-droite-centre",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
    "scores": {
     "Gabriel Attal": 40.0,
     "Marine Le Pen": 60.0
@@ -9604,7 +9629,7 @@
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
-   "source": "https://www.sudradio.fr/sud-radio/exclusif-presidentielle-2027-lisnard-au-second-tour-en-cas-de-candidature-unique-droite-centre",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
    "scores": {
     "Raphaël Glucksmann": 41.0,
     "Marine Le Pen": 59.0
@@ -9617,7 +9642,7 @@
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
-   "source": "https://www.sudradio.fr/sud-radio/exclusif-presidentielle-2027-lisnard-au-second-tour-en-cas-de-candidature-unique-droite-centre",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
    "scores": {
     "David Lisnard": 47.0,
     "Marine Le Pen": 53.0
@@ -9630,7 +9655,7 @@
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
-   "source": "https://www.sudradio.fr/sud-radio/exclusif-presidentielle-2027-lisnard-au-second-tour-en-cas-de-candidature-unique-droite-centre",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
    "scores": {
     "Jean-Luc Mélenchon": 32.0,
     "Marine Le Pen": 68.0
@@ -9643,7 +9668,7 @@
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
-   "source": "https://www.sudradio.fr/sud-radio/exclusif-presidentielle-2027-lisnard-au-second-tour-en-cas-de-candidature-unique-droite-centre",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
    "scores": {
     "Édouard Philippe": 43.0,
     "Marine Le Pen": 57.0
@@ -9656,7 +9681,7 @@
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
-   "source": "https://www.sudradio.fr/sud-radio/exclusif-presidentielle-2027-lisnard-au-second-tour-en-cas-de-candidature-unique-droite-centre",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
    "scores": {
     "Bruno Retailleau": 39.0,
     "Marine Le Pen": 61.0
