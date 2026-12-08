@@ -3,7 +3,7 @@
  "date_premier_tour": "2027-04-18",
  "date_second_tour": "2027-05-02",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
- "source_revision": 242057563,
+ "source_revision": 242065178,
  "recupere_le": "2026-12-08",
  "licence": "CC BY-SA 4.0 — contributeurs de Wikipédia",
  "ajouts": {
@@ -22,7 +22,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.5,
     "Fabien Roussel": 5.0,
-    "Jean-Luc Mélenchon": 17.0,
     "Olivier Faure": 3.0,
     "Marine Tondelier": 1.0,
     "Édouard Philippe": 26.0,
@@ -33,7 +32,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Année 2023",
-   "total_brut": 100.0
+   "total_brut": 83.0
   },
   {
    "sondeur": "Ifop",
@@ -44,7 +43,6 @@
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.5,
-    "Jean-Luc Mélenchon": 22.0,
     "Édouard Philippe": 28.0,
     "Laurent Wauquiez": 4.0,
     "Jean Lassalle": 2.5,
@@ -53,7 +51,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Année 2023",
-   "total_brut": 100.0
+   "total_brut": 78.0
   },
   {
    "sondeur": "Ifop",
@@ -65,7 +63,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.5,
     "Fabien Roussel": 6.0,
-    "Jean-Luc Mélenchon": 20.0,
     "Olivier Faure": 2.0,
     "Marine Tondelier": 1.0,
     "Bruno Le Maire": 18.0,
@@ -76,7 +73,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Année 2023",
-   "total_brut": 100.0
+   "total_brut": 80.0
   },
   {
    "sondeur": "Ifop",
@@ -88,7 +85,6 @@
     "Nathalie Arthaud": 0.5,
     "Philippe Poutou": 2.5,
     "Fabien Roussel": 5.0,
-    "Jean-Luc Mélenchon": 20.0,
     "Olivier Faure": 3.0,
     "Marine Tondelier": 2.0,
     "Gérald Darmanin": 11.0,
@@ -99,7 +95,7 @@
     "Éric Zemmour": 7.0
    },
    "section": "Année 2023",
-   "total_brut": 100.0
+   "total_brut": 80.0
   },
   {
    "sondeur": "Ifop",
@@ -111,7 +107,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 1.5,
     "Fabien Roussel": 6.5,
-    "Jean-Luc Mélenchon": 20.0,
     "Olivier Faure": 2.0,
     "Marine Tondelier": 1.0,
     "François Bayrou": 9.0,
@@ -122,7 +117,7 @@
     "Éric Zemmour": 7.0
    },
    "section": "Année 2023",
-   "total_brut": 100.0
+   "total_brut": 80.0
   },
   {
    "sondeur": "Harris",
@@ -134,7 +129,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
     "Fabien Roussel": 4.0,
-    "Jean-Luc Mélenchon": 16.0,
     "Bernard Cazeneuve": 5.0,
     "Yannick Jadot": 4.0,
     "Édouard Philippe": 24.0,
@@ -144,7 +138,7 @@
     "Éric Zemmour": 7.0
    },
    "section": "Année 2023",
-   "total_brut": 100.0
+   "total_brut": 84.0
   },
   {
    "sondeur": "Harris",
@@ -156,7 +150,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
     "Fabien Roussel": 5.0,
-    "Jean-Luc Mélenchon": 18.0,
     "Bernard Cazeneuve": 7.0,
     "Yannick Jadot": 5.0,
     "Bruno Le Maire": 16.0,
@@ -166,7 +159,7 @@
     "Éric Zemmour": 7.0
    },
    "section": "Année 2023",
-   "total_brut": 100.0
+   "total_brut": 82.0
   },
   {
    "sondeur": "Harris",
@@ -178,7 +171,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
     "Fabien Roussel": 5.0,
-    "Jean-Luc Mélenchon": 19.0,
     "Bernard Cazeneuve": 8.0,
     "Yannick Jadot": 5.0,
     "Gérald Darmanin": 10.0,
@@ -188,7 +180,7 @@
     "Éric Zemmour": 8.0
    },
    "section": "Année 2023",
-   "total_brut": 100.0
+   "total_brut": 81.0
   },
   {
    "sondeur": "Harris",
@@ -200,7 +192,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
     "Fabien Roussel": 4.0,
-    "Jean-Luc Mélenchon": 17.0,
     "Carole Delga": 3.0,
     "Yannick Jadot": 4.0,
     "Édouard Philippe": 24.0,
@@ -210,7 +201,7 @@
     "Éric Zemmour": 7.0
    },
    "section": "Année 2023",
-   "total_brut": 100.0
+   "total_brut": 83.0
   },
   {
    "sondeur": "OpinionWay",
@@ -221,7 +212,6 @@
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 3.0,
-    "Jean-Luc Mélenchon": 17.0,
     "Olivier Faure": 6.0,
     "Sandrine Rousseau": 2.0,
     "Édouard Philippe": 32.0,
@@ -230,7 +220,7 @@
     "Éric Zemmour": 9.0
    },
    "section": "Année 2023",
-   "total_brut": 100.0
+   "total_brut": 83.0
   },
   {
    "sondeur": "Harris",
@@ -242,7 +232,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
     "Fabien Roussel": 6.0,
-    "Jean-Luc Mélenchon": 16.0,
     "Bernard Cazeneuve": 5.0,
     "Yannick Jadot": 5.0,
     "Édouard Philippe": 22.0,
@@ -252,7 +241,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Année 2023",
-   "total_brut": 100.0
+   "total_brut": 84.0
   },
   {
    "sondeur": "Harris",
@@ -264,7 +253,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
     "Fabien Roussel": 6.0,
-    "Jean-Luc Mélenchon": 16.0,
     "Bernard Cazeneuve": 7.0,
     "Yannick Jadot": 5.0,
     "Bruno Le Maire": 16.0,
@@ -274,7 +262,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Année 2023",
-   "total_brut": 100.0
+   "total_brut": 84.0
   },
   {
    "sondeur": "Harris",
@@ -286,7 +274,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
     "Fabien Roussel": 6.0,
-    "Jean-Luc Mélenchon": 16.0,
     "Bernard Cazeneuve": 8.0,
     "Yannick Jadot": 6.0,
     "Gérald Darmanin": 14.0,
@@ -296,7 +283,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Année 2023",
-   "total_brut": 100.0
+   "total_brut": 84.0
   },
   {
    "sondeur": "Harris",
@@ -308,7 +295,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
     "Fabien Roussel": 5.0,
-    "Jean-Luc Mélenchon": 16.0,
     "Bernard Cazeneuve": 8.0,
     "Yannick Jadot": 7.0,
     "Gabriel Attal": 12.0,
@@ -318,7 +304,7 @@
     "Éric Zemmour": 7.0
    },
    "section": "Année 2023",
-   "total_brut": 100.0
+   "total_brut": 84.0
   },
   {
    "sondeur": "Harris",
@@ -330,7 +316,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
     "Fabien Roussel": 6.0,
-    "Jean-Luc Mélenchon": 16.0,
     "Bernard Cazeneuve": 9.0,
     "Yannick Jadot": 5.0,
     "Élisabeth Borne": 11.0,
@@ -340,7 +325,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Année 2023",
-   "total_brut": 100.0
+   "total_brut": 84.0
   },
   {
    "sondeur": "Harris",
@@ -352,7 +337,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
     "Fabien Roussel": 6.0,
-    "Jean-Luc Mélenchon": 17.0,
     "Bernard Cazeneuve": 9.0,
     "Yannick Jadot": 6.0,
     "Jean Castex": 9.0,
@@ -362,7 +346,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Année 2023",
-   "total_brut": 100.0
+   "total_brut": 83.0
   },
   {
    "sondeur": "Harris",
@@ -374,7 +358,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
     "Fabien Roussel": 6.0,
-    "Jean-Luc Mélenchon": 16.0,
     "Bernard Cazeneuve": 10.0,
     "Yannick Jadot": 6.0,
     "François Bayrou": 8.0,
@@ -384,7 +367,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Année 2023",
-   "total_brut": 100.0
+   "total_brut": 84.0
   },
   {
    "sondeur": "Harris",
@@ -396,7 +379,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
     "Fabien Roussel": 6.0,
-    "Jean-Luc Mélenchon": 17.0,
     "Bernard Cazeneuve": 10.0,
     "Yannick Jadot": 7.0,
     "Yaël Braun-Pivet": 5.0,
@@ -406,7 +388,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Année 2023",
-   "total_brut": 100.0
+   "total_brut": 83.0
   },
   {
    "sondeur": "Ifop",
@@ -418,7 +400,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
     "Fabien Roussel": 6.0,
-    "Jean-Luc Mélenchon": 14.0,
     "Olivier Faure": 4.0,
     "Marine Tondelier": 1.0,
     "Édouard Philippe": 25.0,
@@ -429,7 +410,7 @@
     "Éric Zemmour": 6.5
    },
    "section": "Année 2023",
-   "total_brut": 100.0
+   "total_brut": 86.0
   },
   {
    "sondeur": "Ifop",
@@ -441,7 +422,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 1.0,
     "Fabien Roussel": 6.0,
-    "Jean-Luc Mélenchon": 14.0,
     "Olivier Faure": 5.0,
     "Marine Tondelier": 2.0,
     "Gabriel Attal": 19.0,
@@ -452,7 +432,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Année 2023",
-   "total_brut": 100.0
+   "total_brut": 86.0
   },
   {
    "sondeur": "Ifop",
@@ -464,7 +444,6 @@
     "Nathalie Arthaud": 1.5,
     "Philippe Poutou": 1.0,
     "Fabien Roussel": 7.0,
-    "Jean-Luc Mélenchon": 15.0,
     "Olivier Faure": 5.5,
     "Marine Tondelier": 2.0,
     "Bruno Le Maire": 18.0,
@@ -475,7 +454,7 @@
     "Éric Zemmour": 6.5
    },
    "section": "Année 2023",
-   "total_brut": 100.0
+   "total_brut": 85.0
   },
   {
    "sondeur": "Ifop",
@@ -487,7 +466,6 @@
     "Nathalie Arthaud": 1.5,
     "Philippe Poutou": 1.5,
     "Fabien Roussel": 6.0,
-    "Jean-Luc Mélenchon": 15.0,
     "Olivier Faure": 6.0,
     "Marine Tondelier": 2.0,
     "Gérald Darmanin": 16.0,
@@ -498,7 +476,7 @@
     "Éric Zemmour": 7.0
    },
    "section": "Année 2023",
-   "total_brut": 100.0
+   "total_brut": 85.0
   },
   {
    "sondeur": "Ifop",
@@ -510,7 +488,6 @@
     "Nathalie Arthaud": 1.5,
     "Philippe Poutou": 2.0,
     "Fabien Roussel": 7.5,
-    "François Ruffin": 7.0,
     "Olivier Faure": 4.0,
     "Marine Tondelier": 2.0,
     "Édouard Philippe": 26.0,
@@ -521,7 +498,7 @@
     "Éric Zemmour": 6.5
    },
    "section": "Année 2023",
-   "total_brut": 100.0
+   "total_brut": 93.0
   },
   {
    "sondeur": "Ifop",
@@ -533,7 +510,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
     "Fabien Roussel": 5.0,
-    "Jean-Luc Mélenchon": 14.5,
     "Olivier Faure": 4.0,
     "Marine Tondelier": 1.0,
     "Gabriel Attal": 24.0,
@@ -544,7 +520,7 @@
     "Éric Zemmour": 9.0
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 85.5
   },
   {
    "sondeur": "Ifop",
@@ -556,7 +532,6 @@
     "Nathalie Arthaud": 0.5,
     "Philippe Poutou": 1.5,
     "Fabien Roussel": 6.0,
-    "Jean-Luc Mélenchon": 15.0,
     "Olivier Faure": 3.5,
     "Marine Tondelier": 1.5,
     "Édouard Philippe": 26.0,
@@ -567,7 +542,7 @@
     "Éric Zemmour": 8.0
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 85.0
   },
   {
    "sondeur": "Ifop",
@@ -579,7 +554,6 @@
     "Nathalie Arthaud": 0.5,
     "Philippe Poutou": 2.0,
     "Fabien Roussel": 6.5,
-    "Jean-Luc Mélenchon": 14.0,
     "Olivier Faure": 3.5,
     "Marine Tondelier": 1.5,
     "Gabriel Attal": 23.0,
@@ -590,7 +564,7 @@
     "Éric Zemmour": 6.5
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 86.0
   },
   {
    "sondeur": "Ifop",
@@ -602,7 +576,6 @@
     "Nathalie Arthaud": 0.5,
     "Philippe Poutou": 1.5,
     "Fabien Roussel": 6.0,
-    "Jean-Luc Mélenchon": 13.0,
     "Olivier Faure": 3.0,
     "Marine Tondelier": 2.0,
     "Édouard Philippe": 25.0,
@@ -613,7 +586,7 @@
     "Éric Zemmour": 6.5
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ifop",
@@ -625,7 +598,6 @@
     "Nathalie Arthaud": 1.5,
     "Philippe Poutou": 1.5,
     "Fabien Roussel": 4.0,
-    "Jean-Luc Mélenchon": 14.0,
     "Olivier Faure": 2.0,
     "Marine Tondelier": 2.0,
     "Gabriel Attal": 22.0,
@@ -636,7 +608,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 86.0
   },
   {
    "sondeur": "Ifop",
@@ -648,7 +620,6 @@
     "Nathalie Arthaud": 1.5,
     "Philippe Poutou": 1.5,
     "Fabien Roussel": 4.5,
-    "Jean-Luc Mélenchon": 14.0,
     "Olivier Faure": 2.0,
     "Marine Tondelier": 2.5,
     "Édouard Philippe": 22.0,
@@ -659,7 +630,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 86.0
   },
   {
    "sondeur": "Cluster17",
@@ -707,7 +678,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
     "Fabien Roussel": 4.0,
-    "Jean-Luc Mélenchon": 14.0,
     "Olivier Faure": 4.0,
     "Marine Tondelier": 3.0,
     "Gabriel Attal": 20.0,
@@ -718,7 +688,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 86.0
   },
   {
    "sondeur": "Ifop",
@@ -730,7 +700,6 @@
     "Nathalie Arthaud": 1.5,
     "Philippe Poutou": 1.5,
     "Fabien Roussel": 4.5,
-    "Jean-Luc Mélenchon": 13.0,
     "Olivier Faure": 4.5,
     "Marine Tondelier": 2.0,
     "Édouard Philippe": 24.0,
@@ -741,7 +710,7 @@
     "Éric Zemmour": 5.0
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ifop",
@@ -753,7 +722,6 @@
     "Nathalie Arthaud": 1.5,
     "Philippe Poutou": 1.5,
     "Fabien Roussel": 5.0,
-    "Jean-Luc Mélenchon": 16.0,
     "Olivier Faure": 4.5,
     "Marine Tondelier": 2.5,
     "Bruno Le Maire": 14.0,
@@ -764,7 +732,7 @@
     "Éric Zemmour": 7.0
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 84.0
   },
   {
    "sondeur": "Ifop",
@@ -776,7 +744,6 @@
     "Nathalie Arthaud": 2.0,
     "Philippe Poutou": 1.5,
     "Fabien Roussel": 6.0,
-    "Jean-Luc Mélenchon": 15.0,
     "Olivier Faure": 5.5,
     "Marine Tondelier": 3.0,
     "Gérald Darmanin": 12.0,
@@ -787,7 +754,7 @@
     "Éric Zemmour": 6.5
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 85.0
   },
   {
    "sondeur": "Ifop",
@@ -799,7 +766,6 @@
     "Nathalie Arthaud": 1.5,
     "Philippe Poutou": 2.0,
     "Fabien Roussel": 5.0,
-    "François Ruffin": 7.0,
     "Olivier Faure": 3.5,
     "Marine Tondelier": 3.0,
     "Édouard Philippe": 25.0,
@@ -810,7 +776,7 @@
     "Éric Zemmour": 6.5
    },
    "section": "Année 2024",
-   "total_brut": 99.0
+   "total_brut": 92.0
   },
   {
    "sondeur": "Ifop",
@@ -822,7 +788,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
     "Fabien Roussel": 5.5,
-    "Jean-Luc Mélenchon": 12.0,
     "François Hollande": 8.0,
     "Édouard Philippe": 24.0,
     "Laurent Wauquiez": 5.0,
@@ -832,7 +797,7 @@
     "Éric Zemmour": 6.5
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 88.0
   },
   {
    "sondeur": "Ifop",
@@ -844,7 +809,6 @@
     "Nathalie Arthaud": 1.5,
     "Philippe Poutou": 1.0,
     "Fabien Roussel": 5.0,
-    "Jean-Luc Mélenchon": 13.0,
     "Olivier Faure": 4.0,
     "Marine Tondelier": 2.5,
     "Édouard Philippe": 24.0,
@@ -855,7 +819,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ifop",
@@ -867,7 +831,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
     "Fabien Roussel": 5.0,
-    "Jean-Luc Mélenchon": 13.0,
     "Olivier Faure": 3.0,
     "Marine Tondelier": 2.0,
     "Gabriel Attal": 22.0,
@@ -878,7 +841,7 @@
     "Éric Zemmour": 9.0
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ifop",
@@ -890,7 +853,6 @@
     "Nathalie Arthaud": 1.5,
     "Philippe Poutou": 0.5,
     "Fabien Roussel": 4.5,
-    "Jean-Luc Mélenchon": 14.0,
     "Olivier Faure": 3.0,
     "Marine Tondelier": 2.0,
     "Édouard Philippe": 26.0,
@@ -901,7 +863,7 @@
     "Éric Zemmour": 7.0
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 86.0
   },
   {
    "sondeur": "Harris",
@@ -913,7 +875,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
     "Fabien Roussel": 3.0,
-    "Jean-Luc Mélenchon": 15.0,
     "Raphaël Glucksmann": 14.0,
     "Marine Tondelier": 3.0,
     "Gabriel Attal": 20.0,
@@ -923,7 +884,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 85.0
   },
   {
    "sondeur": "Harris",
@@ -935,7 +896,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 1.0,
     "Fabien Roussel": 3.0,
-    "Jean-Luc Mélenchon": 15.0,
     "Raphaël Glucksmann": 14.0,
     "Marine Tondelier": 3.0,
     "Édouard Philippe": 22.0,
@@ -945,7 +905,7 @@
     "Éric Zemmour": 3.0
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 85.0
   },
   {
    "sondeur": "Harris",
@@ -957,7 +917,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
     "Fabien Roussel": 5.0,
-    "Jean-Luc Mélenchon": 16.0,
     "Olivier Faure": 6.0,
     "Marine Tondelier": 4.0,
     "Gabriel Attal": 23.0,
@@ -967,7 +926,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 84.0
   },
   {
    "sondeur": "Harris",
@@ -979,7 +938,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
     "Fabien Roussel": 4.0,
-    "Jean-Luc Mélenchon": 17.0,
     "Olivier Faure": 5.0,
     "Marine Tondelier": 4.0,
     "Édouard Philippe": 24.0,
@@ -989,7 +947,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 83.0
   },
   {
    "sondeur": "Ifop",
@@ -1001,7 +959,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 1.0,
     "Fabien Roussel": 6.0,
-    "Jean-Luc Mélenchon": 10.0,
     "François Hollande": 7.0,
     "Marine Tondelier": 5.0,
     "Gabriel Attal": 22.0,
@@ -1012,7 +969,7 @@
     "Éric Zemmour": 3.0
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 90.0
   },
   {
    "sondeur": "Ifop",
@@ -1024,7 +981,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 1.0,
     "Fabien Roussel": 6.0,
-    "Jean-Luc Mélenchon": 10.0,
     "Olivier Faure": 4.0,
     "Marine Tondelier": 6.0,
     "Gabriel Attal": 24.0,
@@ -1035,7 +991,7 @@
     "Éric Zemmour": 3.0
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 90.0
   },
   {
    "sondeur": "Ifop",
@@ -1047,7 +1003,6 @@
     "Nathalie Arthaud": 0.5,
     "Philippe Poutou": 1.0,
     "Fabien Roussel": 5.0,
-    "Jean-Luc Mélenchon": 9.5,
     "François Hollande": 8.0,
     "Marine Tondelier": 5.0,
     "Édouard Philippe": 26.0,
@@ -1058,7 +1013,7 @@
     "Éric Zemmour": 3.0
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 90.5
   },
   {
    "sondeur": "Ifop",
@@ -1070,7 +1025,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 1.5,
     "Fabien Roussel": 6.0,
-    "Jean-Luc Mélenchon": 9.0,
     "Olivier Faure": 4.0,
     "Marine Tondelier": 5.0,
     "Édouard Philippe": 27.0,
@@ -1081,7 +1035,7 @@
     "Éric Zemmour": 3.5
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 91.0
   },
   {
    "sondeur": "OpinionWay",
@@ -1093,7 +1047,6 @@
     "Nathalie Arthaud": 0.5,
     "Philippe Poutou": 0.5,
     "Fabien Roussel": 4.0,
-    "Jean-Luc Mélenchon": 10.0,
     "Raphaël Glucksmann": 14.0,
     "Sandrine Rousseau": 1.0,
     "Édouard Philippe": 26.0,
@@ -1102,7 +1055,7 @@
     "Éric Zemmour": 5.0
    },
    "section": "Année 2024",
-   "total_brut": 101.0
+   "total_brut": 91.0
   },
   {
    "sondeur": "OpinionWay",
@@ -1113,14 +1066,13 @@
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
-    "Jean-Luc Mélenchon": 15.0,
     "Édouard Philippe": 31.0,
     "Xavier Bertrand": 7.0,
     "Marine Le Pen": 40.0,
     "Éric Zemmour": 4.0
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 85.0
   },
   {
    "sondeur": "OpinionWay",
@@ -1132,7 +1084,6 @@
     "Nathalie Arthaud": 0.5,
     "Philippe Poutou": 0.5,
     "Fabien Roussel": 3.0,
-    "Jean-Luc Mélenchon": 10.0,
     "Raphaël Glucksmann": 12.0,
     "Sandrine Rousseau": 1.0,
     "Gabriel Attal": 8.0,
@@ -1142,7 +1093,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Année 2024",
-   "total_brut": 101.0
+   "total_brut": 91.0
   },
   {
    "sondeur": "OpinionWay",
@@ -1153,7 +1104,6 @@
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
-    "Jean-Luc Mélenchon": 14.0,
     "Gabriel Attal": 10.0,
     "Édouard Philippe": 25.0,
     "Laurent Wauquiez": 6.0,
@@ -1161,7 +1111,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 86.0
   },
   {
    "sondeur": "OpinionWay",
@@ -1173,7 +1123,6 @@
     "Nathalie Arthaud": 0.5,
     "Philippe Poutou": 0.5,
     "Fabien Roussel": 4.0,
-    "Jean-Luc Mélenchon": 10.0,
     "Raphaël Glucksmann": 14.0,
     "Sandrine Rousseau": 1.0,
     "Édouard Philippe": 28.0,
@@ -1182,7 +1131,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Année 2024",
-   "total_brut": 101.0
+   "total_brut": 91.0
   },
   {
    "sondeur": "OpinionWay",
@@ -1194,7 +1143,6 @@
     "Nathalie Arthaud": 0.5,
     "Philippe Poutou": 0.5,
     "Fabien Roussel": 4.0,
-    "Jean-Luc Mélenchon": 10.0,
     "Raphaël Glucksmann": 14.0,
     "Sandrine Rousseau": 1.0,
     "Édouard Philippe": 27.0,
@@ -1203,7 +1151,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Année 2024",
-   "total_brut": 101.0
+   "total_brut": 91.0
   },
   {
    "sondeur": "Ifop",
@@ -1215,7 +1163,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 0.5,
     "Fabien Roussel": 3.0,
-    "Jean-Luc Mélenchon": 12.0,
     "Olivier Faure": 5.0,
     "Marine Tondelier": 4.5,
     "Gabriel Attal": 20.0,
@@ -1226,7 +1173,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 88.0
   },
   {
    "sondeur": "Ifop",
@@ -1238,7 +1185,6 @@
     "Nathalie Arthaud": 0.5,
     "Philippe Poutou": 0.5,
     "Fabien Roussel": 3.0,
-    "Jean-Luc Mélenchon": 12.0,
     "Olivier Faure": 4.0,
     "Marine Tondelier": 4.5,
     "Édouard Philippe": 25.0,
@@ -1249,7 +1195,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 88.0
   },
   {
    "sondeur": "Ifop",
@@ -1261,7 +1207,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 0.5,
     "Fabien Roussel": 3.0,
-    "Jean-Luc Mélenchon": 11.0,
     "François Hollande": 7.0,
     "Marine Tondelier": 4.0,
     "Édouard Philippe": 24.0,
@@ -1272,7 +1217,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 89.0
   },
   {
    "sondeur": "Ifop",
@@ -1284,7 +1229,6 @@
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 0.5,
     "Fabien Roussel": 3.0,
-    "Jean-Luc Mélenchon": 12.0,
     "Olivier Faure": 4.0,
     "Marine Tondelier": 5.0,
     "Édouard Philippe": 26.0,
@@ -1295,7 +1239,7 @@
     "Éric Zemmour": 3.0
    },
    "section": "Année 2024",
-   "total_brut": 100.0
+   "total_brut": 88.0
   },
   {
    "sondeur": "Ifop",
@@ -1306,7 +1250,6 @@
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 1.0,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 3.0,
     "Olivier Faure": 5.0,
@@ -1317,7 +1260,7 @@
     "Éric Zemmour": 5.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ifop",
@@ -1328,7 +1271,6 @@
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 1.0,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 2.0,
     "Marine Tondelier": 3.0,
     "Raphaël Glucksmann": 11.0,
@@ -1339,7 +1281,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ifop",
@@ -1350,7 +1292,6 @@
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 1.0,
-    "Jean-Luc Mélenchon": 12.0,
     "Fabien Roussel": 4.0,
     "Marine Tondelier": 3.0,
     "Olivier Faure": 4.0,
@@ -1361,7 +1302,7 @@
     "Éric Zemmour": 5.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 88.0
   },
   {
    "sondeur": "Ifop",
@@ -1372,7 +1313,6 @@
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 1.0,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 4.0,
     "Marine Tondelier": 3.0,
     "Olivier Faure": 5.0,
@@ -1383,7 +1323,7 @@
     "Éric Zemmour": 5.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Harris",
@@ -1394,7 +1334,6 @@
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 1.0,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 4.0,
     "Marine Tondelier": 4.0,
     "Olivier Faure": 5.0,
@@ -1405,7 +1344,7 @@
     "Éric Zemmour": 5.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Harris",
@@ -1416,7 +1355,6 @@
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 1.0,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 4.0,
     "Marine Tondelier": 4.0,
     "Olivier Faure": 5.0,
@@ -1427,7 +1365,7 @@
     "Éric Zemmour": 5.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Elabe",
@@ -1438,7 +1376,6 @@
    "scores": {
     "Nathalie Arthaud": 1.5,
     "Philippe Poutou": 2.0,
-    "Jean-Luc Mélenchon": 10.5,
     "Fabien Roussel": 5.5,
     "Marine Tondelier": 4.5,
     "Olivier Faure": 4.0,
@@ -1450,7 +1387,7 @@
     "Éric Zemmour": 5.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 89.5
   },
   {
    "sondeur": "Elabe",
@@ -1461,7 +1398,6 @@
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 1.5,
-    "Jean-Luc Mélenchon": 9.5,
     "Fabien Roussel": 4.5,
     "Marine Tondelier": 3.5,
     "Raphaël Glucksmann": 10.5,
@@ -1473,7 +1409,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 90.5
   },
   {
    "sondeur": "Elabe",
@@ -1484,7 +1420,6 @@
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 1.5,
-    "Jean-Luc Mélenchon": 10.0,
     "Fabien Roussel": 5.5,
     "Marine Tondelier": 6.0,
     "François Hollande": 6.0,
@@ -1495,7 +1430,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 90.0
   },
   {
    "sondeur": "Elabe",
@@ -1506,7 +1441,6 @@
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
-    "Jean-Luc Mélenchon": 11.0,
     "Fabien Roussel": 5.5,
     "Marine Tondelier": 6.0,
     "Olivier Faure": 4.0,
@@ -1517,7 +1451,7 @@
     "Éric Zemmour": 3.5
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 89.0
   },
   {
    "sondeur": "Elabe",
@@ -1528,7 +1462,6 @@
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Philippe Poutou": 2.0,
-    "Jean-Luc Mélenchon": 9.5,
     "Fabien Roussel": 5.0,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 10.5,
@@ -1539,7 +1472,7 @@
     "Éric Zemmour": 3.5
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 90.5
   },
   {
    "sondeur": "Elabe",
@@ -1550,7 +1483,6 @@
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
-    "Jean-Luc Mélenchon": 10.0,
     "Fabien Roussel": 6.0,
     "Marine Tondelier": 5.5,
     "François Hollande": 5.5,
@@ -1561,7 +1493,7 @@
     "Éric Zemmour": 3.5
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 90.0
   },
   {
    "sondeur": "Ifop",
@@ -1571,7 +1503,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9930-pres-ifop-hexagone-5-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 10.0,
     "Fabien Roussel": 2.5,
     "Marine Tondelier": 2.0,
     "Raphaël Glucksmann": 9.0,
@@ -1585,7 +1516,7 @@
     "François Ruffin": 4.5
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 90.0
   },
   {
    "sondeur": "Ifop",
@@ -1595,7 +1526,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9930-pres-ifop-hexagone-5-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 10.0,
     "Fabien Roussel": 2.5,
     "Marine Tondelier": 2.5,
     "Raphaël Glucksmann": 10.0,
@@ -1607,7 +1537,7 @@
     "François Ruffin": 5.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 90.0
   },
   {
    "sondeur": "Ifop",
@@ -1617,7 +1547,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9930-pres-ifop-hexagone-5-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 10.0,
     "Fabien Roussel": 2.5,
     "Marine Tondelier": 3.0,
     "Raphaël Glucksmann": 10.0,
@@ -1629,7 +1558,7 @@
     "François Ruffin": 5.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 90.0
   },
   {
    "sondeur": "Ifop",
@@ -1639,7 +1568,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9930-pres-ifop-hexagone-5-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 10.0,
     "Fabien Roussel": 2.5,
     "Marine Tondelier": 3.0,
     "Raphaël Glucksmann": 11.5,
@@ -1651,7 +1579,7 @@
     "François Ruffin": 5.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 90.0
   },
   {
    "sondeur": "Ifop",
@@ -1661,7 +1589,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9930-pres-ifop-hexagone-5-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 1.5,
-    "Jean-Luc Mélenchon": 13.0,
     "Raphaël Glucksmann": 15.0,
     "Édouard Philippe": 22.0,
     "Bruno Retailleau": 9.0,
@@ -1670,7 +1597,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ifop",
@@ -1680,7 +1607,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9930-pres-ifop-hexagone-5-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 2.0,
-    "Jean-Luc Mélenchon": 12.0,
     "Édouard Philippe": 26.0,
     "Bruno Retailleau": 10.0,
     "Nicolas Dupont-Aignan": 3.0,
@@ -1689,7 +1615,7 @@
     "François Ruffin": 10.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 88.0
   },
   {
    "sondeur": "Odoxa",
@@ -1700,7 +1626,6 @@
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
-    "Jean-Luc Mélenchon": 12.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 12.0,
@@ -1711,7 +1636,7 @@
     "Éric Zemmour": 3.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 88.0
   },
   {
    "sondeur": "Odoxa",
@@ -1722,7 +1647,6 @@
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Philippe Poutou": 2.0,
-    "Jean-Luc Mélenchon": 12.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 3.0,
     "Raphaël Glucksmann": 11.5,
@@ -1733,7 +1657,7 @@
     "Éric Zemmour": 3.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 88.0
   },
   {
    "sondeur": "Ifop",
@@ -1743,7 +1667,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9930-pres-ifop-hexagone-5-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
-    "Jean-Luc Mélenchon": 10.0,
     "Fabien Roussel": 2.0,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 10.0,
@@ -1755,7 +1678,7 @@
     "François Ruffin": 5.5
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 90.0
   },
   {
    "sondeur": "Ifop",
@@ -1765,7 +1688,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9930-pres-ifop-hexagone-5-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 10.0,
     "Fabien Roussel": 2.0,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 10.0,
@@ -1777,7 +1699,7 @@
     "François Ruffin": 5.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 90.0
   },
   {
    "sondeur": "Harris",
@@ -1787,7 +1709,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9942-p-toluna-hi-lci-20-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 15.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 3.0,
     "Raphaël Glucksmann": 11.0,
@@ -1797,7 +1718,7 @@
     "Éric Zemmour": 5.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 85.0
   },
   {
    "sondeur": "Harris",
@@ -1807,7 +1728,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9942-p-toluna-hi-lci-20-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 14.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 3.0,
     "Raphaël Glucksmann": 11.0,
@@ -1817,7 +1737,7 @@
     "Éric Zemmour": 5.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 86.0
   },
   {
    "sondeur": "Harris",
@@ -1827,7 +1747,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9942-p-toluna-hi-lci-20-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 14.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 3.0,
     "Raphaël Glucksmann": 10.0,
@@ -1837,7 +1756,7 @@
     "Éric Zemmour": 5.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 86.0
   },
   {
    "sondeur": "Harris",
@@ -1847,7 +1766,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9942-p-toluna-hi-lci-20-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 14.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 3.0,
     "Raphaël Glucksmann": 10.0,
@@ -1857,7 +1775,7 @@
     "Éric Zemmour": 5.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 86.0
   },
   {
    "sondeur": "Ifop",
@@ -1867,7 +1785,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9944-pres-ifop-le-figaro-sud-radio-21-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 3.5,
     "Marine Tondelier": 4.5,
     "Olivier Faure": 4.5,
@@ -1878,7 +1795,7 @@
     "Éric Zemmour": 3.5
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ifop",
@@ -1888,7 +1805,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9944-pres-ifop-le-figaro-sud-radio-21-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 13.5,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 5.0,
     "Olivier Faure": 4.5,
@@ -1899,7 +1815,7 @@
     "Éric Zemmour": 3.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 86.5
   },
   {
    "sondeur": "Ifop",
@@ -1909,7 +1825,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/septembre/9987-pres-ifop-lopinion-sud-radio-29-septembre.pdf",
    "scores": {
     "Nathalie Arthaud": 2.0,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 4.0,
     "Raphaël Glucksmann": 16.0,
     "François Bayrou": 3.0,
@@ -1920,7 +1835,7 @@
     "Éric Zemmour": 5.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ifop",
@@ -1930,7 +1845,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/septembre/9987-pres-ifop-lopinion-sud-radio-29-septembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 4.0,
     "Raphaël Glucksmann": 16.0,
     "Gérald Darmanin": 7.0,
@@ -1941,7 +1855,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ifop",
@@ -1951,7 +1865,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/septembre/9987-pres-ifop-lopinion-sud-radio-29-septembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.5,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 4.0,
     "Raphaël Glucksmann": 14.0,
     "Gabriel Attal": 10.0,
@@ -1962,7 +1875,7 @@
     "Éric Zemmour": 5.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ifop",
@@ -1972,7 +1885,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/septembre/9987-pres-ifop-lopinion-sud-radio-29-septembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 5.0,
     "Olivier Faure": 7.0,
     "Édouard Philippe": 19.0,
@@ -1983,7 +1895,7 @@
     "Éric Zemmour": 4.5
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ifop",
@@ -1993,7 +1905,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/septembre/9987-pres-ifop-lopinion-sud-radio-29-septembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 12.0,
     "Fabien Roussel": 3.5,
     "Raphaël Glucksmann": 15.0,
     "Édouard Philippe": 16.0,
@@ -2004,7 +1915,7 @@
     "Éric Zemmour": 4.5
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 88.0
   },
   {
    "sondeur": "Ifop",
@@ -2014,7 +1925,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/septembre/9987-pres-ifop-lopinion-sud-radio-29-septembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 12.0,
     "Fabien Roussel": 3.0,
     "Raphaël Glucksmann": 15.0,
     "Édouard Philippe": 16.0,
@@ -2025,7 +1935,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 88.0
   },
   {
    "sondeur": "Cluster17",
@@ -2035,7 +1945,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/octobre/9990-pres-cluster-17-le-point-3-octobre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.5,
-    "Jean-Luc Mélenchon": 14.0,
     "Fabien Roussel": 4.0,
     "Olivier Faure": 8.0,
     "Édouard Philippe": 19.5,
@@ -2045,7 +1954,7 @@
     "Éric Zemmour": 5.5
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 86.0
   },
   {
    "sondeur": "Cluster17",
@@ -2055,7 +1964,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/octobre/9990-pres-cluster-17-le-point-3-octobre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 15.0,
     "Fabien Roussel": 4.0,
     "Marine Tondelier": 7.5,
     "Édouard Philippe": 19.5,
@@ -2065,7 +1973,7 @@
     "Éric Zemmour": 5.5
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 85.0
   },
   {
    "sondeur": "Cluster17",
@@ -2075,7 +1983,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/octobre/9990-pres-cluster-17-le-point-3-octobre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.5,
-    "Jean-Luc Mélenchon": 15.0,
     "Fabien Roussel": 3.0,
     "Raphaël Glucksmann": 15.0,
     "Gabriel Attal": 12.0,
@@ -2085,7 +1992,7 @@
     "Éric Zemmour": 5.5
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 85.0
   },
   {
    "sondeur": "Cluster17",
@@ -2095,7 +2002,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/octobre/9990-pres-cluster-17-le-point-3-octobre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 15.0,
     "Fabien Roussel": 3.0,
     "Raphaël Glucksmann": 15.0,
     "Édouard Philippe": 15.0,
@@ -2105,7 +2011,7 @@
     "Éric Zemmour": 5.5
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 85.0
   },
   {
    "sondeur": "Harris",
@@ -2115,7 +2021,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/octobre/9995-pres-toluna-harris-interactive-rtl-8-octobre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 14.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 3.0,
     "Raphaël Glucksmann": 12.0,
@@ -2126,7 +2031,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 86.0
   },
   {
    "sondeur": "Harris",
@@ -2136,7 +2041,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/octobre/9995-pres-toluna-harris-interactive-rtl-8-octobre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 14.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 3.0,
     "Raphaël Glucksmann": 14.0,
@@ -2147,7 +2051,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 86.0
   },
   {
    "sondeur": "Harris",
@@ -2157,7 +2061,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/octobre/9995-pres-toluna-harris-interactive-rtl-8-octobre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 14.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 3.0,
     "Raphaël Glucksmann": 12.0,
@@ -2168,7 +2071,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 86.0
   },
   {
    "sondeur": "Harris",
@@ -2178,7 +2081,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/octobre/9995-pres-toluna-harris-interactive-rtl-8-octobre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 14.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 3.0,
     "Raphaël Glucksmann": 14.0,
@@ -2189,7 +2091,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 86.0
   },
   {
    "sondeur": "Elabe",
@@ -2199,7 +2101,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 12.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 5.5,
     "François Hollande": 6.5,
@@ -2211,7 +2112,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 88.0
   },
   {
    "sondeur": "Elabe",
@@ -2221,7 +2122,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 12.5,
     "Fabien Roussel": 4.5,
     "Marine Tondelier": 5.5,
     "Olivier Faure": 5.5,
@@ -2233,7 +2133,7 @@
     "Sarah Knafo": 6.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 87.5
   },
   {
    "sondeur": "Elabe",
@@ -2243,7 +2143,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.5,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 5.0,
     "Raphaël Glucksmann": 13.0,
@@ -2255,7 +2154,7 @@
     "Philippe de Villiers": 4.5
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Elabe",
@@ -2265,7 +2164,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.5,
-    "Jean-Luc Mélenchon": 11.5,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 4.5,
     "Raphaël Glucksmann": 12.0,
@@ -2277,7 +2175,7 @@
     "Sarah Knafo": 6.5
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 88.5
   },
   {
    "sondeur": "Elabe",
@@ -2287,7 +2185,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 12.5,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 4.5,
     "Raphaël Glucksmann": 11.0,
@@ -2299,7 +2196,7 @@
     "Éric Zemmour": 4.5
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 87.5
   },
   {
    "sondeur": "Odoxa",
@@ -2309,7 +2206,6 @@
    "source": "https://www.odoxa.fr/sondage/jordan-bardella-est-la-personnalite-politique-preferee-des-francais-et-remporterait-la-presidentielle-si-elle-avait-lieu-dimanche-prochain/",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 12.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 6.5,
     "Raphaël Glucksmann": 14.5,
@@ -2320,7 +2216,7 @@
     "Éric Zemmour": 3.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 88.0
   },
   {
    "sondeur": "Odoxa",
@@ -2330,7 +2226,6 @@
    "source": "https://www.odoxa.fr/sondage/jordan-bardella-est-la-personnalite-politique-preferee-des-francais-et-remporterait-la-presidentielle-si-elle-avait-lieu-dimanche-prochain/",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 11.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 6.0,
     "Raphaël Glucksmann": 13.5,
@@ -2341,7 +2236,7 @@
     "Éric Zemmour": 3.5
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 89.0
   },
   {
    "sondeur": "Verian",
@@ -2350,7 +2245,6 @@
    "echantillon": 938,
    "source": "https://www.commission-des-sondages.fr/files/notices/2025/novembre/10024-pres-verian-lhemicycle-27-novembre.pdf",
    "scores": {
-    "Jean-Luc Mélenchon": 12.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 5.0,
     "Raphaël Glucksmann": 13.0,
@@ -2361,7 +2255,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Année 2025",
-   "total_brut": 100.0
+   "total_brut": 88.0
   },
   {
    "sondeur": "Ifop",
@@ -2371,7 +2265,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10118-pres-ifop-le-figaro-4-mars.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 11.0,
     "Fabien Roussel": 2.0,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 10.0,
@@ -2383,7 +2276,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 89.0
   },
   {
    "sondeur": "Ifop",
@@ -2393,7 +2286,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10118-pres-ifop-le-figaro-4-mars.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 10.0,
     "Fabien Roussel": 2.0,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 11.0,
@@ -2405,7 +2297,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 90.0
   },
   {
    "sondeur": "Ifop",
@@ -2415,7 +2307,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10118-pres-ifop-le-figaro-4-mars.pdf",
    "scores": {
     "Nathalie Arthaud": 2.0,
-    "Jean-Luc Mélenchon": 10.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 12.0,
@@ -2427,7 +2318,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 90.0
   },
   {
    "sondeur": "Ifop",
@@ -2437,7 +2328,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10118-pres-ifop-le-figaro-4-mars.pdf",
    "scores": {
     "Nathalie Arthaud": 2.0,
-    "Jean-Luc Mélenchon": 11.0,
     "Fabien Roussel": 2.0,
     "Marine Tondelier": 4.5,
     "Raphaël Glucksmann": 12.0,
@@ -2449,7 +2339,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 89.0
   },
   {
    "sondeur": "Ifop",
@@ -2459,7 +2349,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10118-pres-ifop-le-figaro-4-mars.pdf",
    "scores": {
     "Nathalie Arthaud": 1.5,
-    "Jean-Luc Mélenchon": 10.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 13.0,
@@ -2471,7 +2360,7 @@
     "Éric Zemmour": 3.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 90.0
   },
   {
    "sondeur": "Ifop",
@@ -2481,7 +2370,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10118-pres-ifop-le-figaro-4-mars.pdf",
    "scores": {
     "Nathalie Arthaud": 2.0,
-    "Jean-Luc Mélenchon": 10.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 4.5,
     "Raphaël Glucksmann": 13.0,
@@ -2493,7 +2381,7 @@
     "Éric Zemmour": 3.5
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 90.0
   },
   {
    "sondeur": "Ifop",
@@ -2503,7 +2391,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10118-pres-ifop-le-figaro-4-mars.pdf",
    "scores": {
     "Nathalie Arthaud": 2.0,
-    "Jean-Luc Mélenchon": 12.0,
     "Fabien Roussel": 2.5,
     "Marine Tondelier": 4.5,
     "Raphaël Glucksmann": 11.0,
@@ -2513,7 +2400,7 @@
     "Éric Zemmour": 5.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 88.0
   },
   {
    "sondeur": "Ifop",
@@ -2523,7 +2410,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10118-pres-ifop-le-figaro-4-mars.pdf",
    "scores": {
     "Nathalie Arthaud": 2.0,
-    "Jean-Luc Mélenchon": 12.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 5.0,
     "Raphaël Glucksmann": 16.0,
@@ -2533,7 +2419,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 88.0
   },
   {
    "sondeur": "Ifop",
@@ -2543,7 +2429,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10118-pres-ifop-le-figaro-4-mars.pdf",
    "scores": {
     "Nathalie Arthaud": 2.0,
-    "Jean-Luc Mélenchon": 11.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 5.0,
     "François Hollande": 8.0,
@@ -2554,7 +2439,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 89.0
   },
   {
    "sondeur": "Ifop",
@@ -2564,7 +2449,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10118-pres-ifop-le-figaro-4-mars.pdf",
    "scores": {
     "Nathalie Arthaud": 2.0,
-    "Jean-Luc Mélenchon": 11.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 5.0,
     "Olivier Faure": 5.0,
@@ -2575,7 +2459,7 @@
     "Éric Zemmour": 4.5
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 89.0
   },
   {
    "sondeur": "Harris",
@@ -2585,7 +2469,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10165-pres-toluna-harris-interactive-22-mars.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 11.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 14.0,
@@ -2596,7 +2479,7 @@
     "Éric Zemmour": 5.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 89.0
   },
   {
    "sondeur": "Harris",
@@ -2606,7 +2489,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10165-pres-toluna-harris-interactive-22-mars.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 11.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 5.0,
     "Raphaël Glucksmann": 14.0,
@@ -2617,7 +2499,7 @@
     "Éric Zemmour": 5.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 89.0
   },
   {
    "sondeur": "Odoxa",
@@ -2627,7 +2509,6 @@
    "source": "https://www.odoxa.fr/sondage/spectaculaire-come-back-dedouard-philippe-il-remporterait-aujourdhui-la-presidentielle/",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 12.0,
     "Fabien Roussel": 2.0,
     "Marine Tondelier": 5.0,
     "Raphaël Glucksmann": 10.0,
@@ -2638,7 +2519,7 @@
     "Sarah Knafo": 5.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 88.0
   },
   {
    "sondeur": "Odoxa",
@@ -2648,7 +2529,6 @@
    "source": "https://www.odoxa.fr/sondage/spectaculaire-come-back-dedouard-philippe-il-remporterait-aujourdhui-la-presidentielle/",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 2.0,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 10.0,
@@ -2658,7 +2538,7 @@
     "Sarah Knafo": 5.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Elabe",
@@ -2668,7 +2548,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10166-pres-elabe-28-mars.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
-    "Jean-Luc Mélenchon": 10.5,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 4.5,
     "Raphaël Glucksmann": 10.5,
@@ -2680,7 +2559,7 @@
     "Éric Zemmour": 3.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 89.5
   },
   {
    "sondeur": "Elabe",
@@ -2690,7 +2569,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10166-pres-elabe-28-mars.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
-    "Jean-Luc Mélenchon": 11.5,
     "Fabien Roussel": 3.5,
     "Marine Tondelier": 5.0,
     "Raphaël Glucksmann": 8.5,
@@ -2702,7 +2580,7 @@
     "Éric Zemmour": 3.5
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 88.5
   },
   {
    "sondeur": "Elabe",
@@ -2712,7 +2590,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10166-pres-elabe-28-mars.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 12.0,
     "Fabien Roussel": 4.0,
     "Marine Tondelier": 4.5,
     "Olivier Faure": 4.5,
@@ -2723,7 +2600,7 @@
     "Sarah Knafo": 5.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 88.0
   },
   {
    "sondeur": "Elabe",
@@ -2733,7 +2610,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10166-pres-elabe-28-mars.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 12.0,
     "Fabien Roussel": 2.5,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 12.5,
@@ -2745,7 +2621,7 @@
     "Sarah Knafo": 4.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 88.0
   },
   {
    "sondeur": "Elabe",
@@ -2755,7 +2631,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10166-pres-elabe-28-mars.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 5.0,
     "Raphaël Glucksmann": 12.5,
@@ -2767,7 +2642,7 @@
     "Sarah Knafo": 3.5
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Elabe",
@@ -2777,7 +2652,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10166-pres-elabe-28-mars.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 11.0,
     "Fabien Roussel": 3.0,
     "François Ruffin": 8.0,
     "Raphaël Glucksmann": 12.0,
@@ -2789,7 +2663,7 @@
     "Éric Zemmour": 3.5
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 89.0
   },
   {
    "sondeur": "Harris",
@@ -2799,7 +2673,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10180-pres-toluna-harris-interactive-rtl-4-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 12.0,
     "Fabien Roussel": 4.0,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 11.0,
@@ -2810,7 +2683,7 @@
     "Éric Zemmour": 5.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 88.0
   },
   {
    "sondeur": "Harris",
@@ -2820,7 +2693,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10180-pres-toluna-harris-interactive-rtl-4-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 12.0,
@@ -2831,7 +2703,7 @@
     "Éric Zemmour": 5.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Harris",
@@ -2841,7 +2713,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10180-pres-toluna-harris-interactive-rtl-4-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 12.0,
     "Fabien Roussel": 4.0,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 11.0,
@@ -2852,7 +2723,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 88.0
   },
   {
    "sondeur": "Harris",
@@ -2862,7 +2733,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10180-pres-toluna-harris-interactive-rtl-4-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 12.0,
     "Fabien Roussel": 4.0,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 12.0,
@@ -2873,7 +2743,7 @@
     "Éric Zemmour": 5.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 88.0
   },
   {
    "sondeur": "Odoxa",
@@ -2883,7 +2753,6 @@
    "source": "https://www.odoxa.fr/sondage/philippe-seffondre-melenchon-decolle-bardella-simpose/",
    "scores": {
     "Nathalie Arthaud": 0.5,
-    "Jean-Luc Mélenchon": 16.0,
     "Fabien Roussel": 2.5,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 11.0,
@@ -2894,7 +2763,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 84.0
   },
   {
    "sondeur": "Harris",
@@ -2904,7 +2773,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10192-pres-toluna-harris-interactive-29-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 15.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 3.0,
     "Raphaël Glucksmann": 10.0,
@@ -2915,7 +2783,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 85.0
   },
   {
    "sondeur": "Harris",
@@ -2925,7 +2793,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10192-pres-toluna-harris-interactive-29-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 15.0,
     "Fabien Roussel": 4.0,
     "Marine Tondelier": 3.0,
     "Raphaël Glucksmann": 11.0,
@@ -2936,7 +2803,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 85.0
   },
   {
    "sondeur": "Harris",
@@ -2946,7 +2813,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10192-pres-toluna-harris-interactive-29-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 14.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 3.0,
     "Raphaël Glucksmann": 11.0,
@@ -2957,7 +2823,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 86.0
   },
   {
    "sondeur": "Harris",
@@ -2967,7 +2833,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10192-pres-toluna-harris-interactive-29-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 15.0,
     "Fabien Roussel": 4.0,
     "Marine Tondelier": 3.0,
     "Raphaël Glucksmann": 11.0,
@@ -2978,7 +2843,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 85.0
   },
   {
    "sondeur": "Harris",
@@ -2988,7 +2853,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10192-pres-toluna-harris-interactive-29-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 14.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 3.0,
     "Raphaël Glucksmann": 10.0,
@@ -3000,7 +2864,7 @@
     "Éric Zemmour": 5.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 86.0
   },
   {
    "sondeur": "Ipsos",
@@ -3010,7 +2874,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10195-pres-ipsos-bva-le-parisien-1er-juin.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 11.0,
@@ -3022,7 +2885,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ipsos",
@@ -3032,7 +2895,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10195-pres-ipsos-bva-le-parisien-1er-juin.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 11.0,
@@ -3044,7 +2906,7 @@
     "Éric Zemmour": 4.5
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ipsos",
@@ -3054,7 +2916,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10195-pres-ipsos-bva-le-parisien-1er-juin.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 13.5,
     "Fabien Roussel": 4.0,
     "Marine Tondelier": 4.0,
     "François Hollande": 7.0,
@@ -3066,7 +2927,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 86.5
   },
   {
    "sondeur": "Ipsos",
@@ -3076,7 +2937,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10195-pres-ipsos-bva-le-parisien-1er-juin.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 13.5,
     "Fabien Roussel": 4.0,
     "Marine Tondelier": 4.0,
     "François Hollande": 7.0,
@@ -3088,7 +2948,7 @@
     "Éric Zemmour": 4.5
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 86.5
   },
   {
    "sondeur": "Ipsos",
@@ -3098,7 +2958,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10195-pres-ipsos-bva-le-parisien-1er-juin.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 14.0,
@@ -3109,7 +2968,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ipsos",
@@ -3119,7 +2978,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10195-pres-ipsos-bva-le-parisien-1er-juin.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 13.0,
@@ -3130,7 +2988,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ipsos",
@@ -3140,7 +2998,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10195-pres-ipsos-bva-le-parisien-1er-juin.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 13.5,
     "Fabien Roussel": 3.5,
     "Marine Tondelier": 5.0,
     "François Hollande": 8.0,
@@ -3151,7 +3008,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 86.5
   },
   {
    "sondeur": "Ipsos",
@@ -3161,7 +3018,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10195-pres-ipsos-bva-le-parisien-1er-juin.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 13.5,
     "Fabien Roussel": 4.0,
     "Marine Tondelier": 5.0,
     "François Hollande": 7.5,
@@ -3172,7 +3028,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 86.5
   },
   {
    "sondeur": "Ifop",
@@ -3182,7 +3038,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10193-pres-ifop-le-figaro-29-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 2.5,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 9.0,
@@ -3194,7 +3049,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ifop",
@@ -3204,7 +3059,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10193-pres-ifop-le-figaro-29-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 3.5,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 10.0,
@@ -3216,7 +3070,7 @@
     "Éric Zemmour": 3.5
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ifop",
@@ -3226,7 +3080,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10193-pres-ifop-le-figaro-29-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 11.0,
@@ -3238,7 +3091,7 @@
     "Éric Zemmour": 3.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ifop",
@@ -3248,7 +3101,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10193-pres-ifop-le-figaro-29-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 11.0,
@@ -3260,7 +3112,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ifop",
@@ -3270,7 +3122,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10193-pres-ifop-le-figaro-29-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 3.5,
     "Raphaël Glucksmann": 11.5,
@@ -3282,7 +3133,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ifop",
@@ -3292,7 +3143,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10193-pres-ifop-le-figaro-29-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
-    "Jean-Luc Mélenchon": 14.0,
     "Fabien Roussel": 4.0,
     "Marine Tondelier": 5.0,
     "François Hollande": 8.0,
@@ -3303,7 +3153,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 86.0
   },
   {
    "sondeur": "Ifop",
@@ -3313,7 +3163,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10193-pres-ifop-le-figaro-29-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 13.5,
     "Fabien Roussel": 3.5,
     "Marine Tondelier": 5.0,
     "François Hollande": 8.0,
@@ -3324,7 +3173,7 @@
     "Éric Zemmour": 3.5
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 86.5
   },
   {
    "sondeur": "Ifop",
@@ -3334,7 +3183,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10193-pres-ifop-le-figaro-29-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
-    "Jean-Luc Mélenchon": 12.5,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 9.0,
@@ -3346,7 +3194,7 @@
     "François Ruffin": 3.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 87.5
   },
   {
    "sondeur": "Ifop",
@@ -3356,7 +3204,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10193-pres-ifop-le-figaro-29-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
-    "Jean-Luc Mélenchon": 13.5,
     "Fabien Roussel": 6.0,
     "Marine Tondelier": 4.0,
     "Olivier Faure": 4.0,
@@ -3367,7 +3214,7 @@
     "Éric Zemmour": 3.5
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 86.5
   },
   {
    "sondeur": "Ifop",
@@ -3377,7 +3224,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10193-pres-ifop-le-figaro-29-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 1.5,
-    "Jean-Luc Mélenchon": 15.0,
     "François Hollande": 11.0,
     "Édouard Philippe": 22.0,
     "Bruno Retailleau": 10.0,
@@ -3386,7 +3232,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 85.0
   },
   {
    "sondeur": "Ifop",
@@ -3396,7 +3242,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10193-pres-ifop-le-figaro-29-mai.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 15.0,
     "Raphaël Glucksmann": 12.0,
     "Édouard Philippe": 22.0,
     "Bruno Retailleau": 10.0,
@@ -3405,7 +3250,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 85.0
   },
   {
    "sondeur": "OpinionWay",
@@ -3415,7 +3260,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10205-pres-iv-opinionway-jdd-13-juin.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 16.0,
     "Raphaël Glucksmann": 16.0,
     "Édouard Philippe": 19.0,
     "Bruno Retailleau": 9.0,
@@ -3424,7 +3268,7 @@
     "Éric Zemmour": 3.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 84.0
   },
   {
    "sondeur": "OpinionWay",
@@ -3434,7 +3278,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10205-pres-iv-opinionway-jdd-13-juin.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 5.0,
     "Raphaël Glucksmann": 13.0,
@@ -3445,7 +3288,7 @@
     "Éric Zemmour": 3.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "OpinionWay",
@@ -3455,7 +3298,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10205-pres-iv-opinionway-jdd-13-juin.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 4.0,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 14.0,
@@ -3466,7 +3308,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ifop",
@@ -3476,7 +3318,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10211-pres-iv-ifop-le-figaro-25-juin.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 2.5,
     "Raphaël Glucksmann": 9.0,
@@ -3488,7 +3329,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ifop",
@@ -3498,7 +3339,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10211-pres-iv-ifop-le-figaro-25-juin.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 3.5,
     "Raphaël Glucksmann": 10.0,
@@ -3509,7 +3349,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ifop",
@@ -3519,7 +3359,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10211-pres-iv-ifop-le-figaro-25-juin.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 2.5,
     "Marine Tondelier": 3.5,
     "Raphaël Glucksmann": 11.0,
@@ -3530,7 +3369,7 @@
     "Éric Zemmour": 4.5
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ifop",
@@ -3540,7 +3379,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10211-pres-iv-ifop-le-figaro-25-juin.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 12.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 4.0,
     "Raphaël Glucksmann": 9.0,
@@ -3551,7 +3389,7 @@
     "Éric Zemmour": 6.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 88.0
   },
   {
    "sondeur": "Ifop",
@@ -3561,7 +3399,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10211-pres-iv-ifop-le-figaro-25-juin.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 3.0,
     "Marine Tondelier": 3.0,
     "Raphaël Glucksmann": 11.0,
@@ -3572,7 +3409,7 @@
     "Éric Zemmour": 5.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ifop",
@@ -3582,7 +3419,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10211-pres-iv-ifop-le-figaro-25-juin.pdf",
    "scores": {
     "Nathalie Arthaud": 1.5,
-    "Jean-Luc Mélenchon": 15.0,
     "François Hollande": 9.0,
     "Édouard Philippe": 21.0,
     "Bruno Retailleau": 10.0,
@@ -3591,7 +3427,7 @@
     "Éric Zemmour": 3.5
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 85.0
   },
   {
    "sondeur": "Ifop",
@@ -3601,7 +3437,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10211-pres-iv-ifop-le-figaro-25-juin.pdf",
    "scores": {
     "Nathalie Arthaud": 1.5,
-    "Jean-Luc Mélenchon": 14.0,
     "Raphaël Glucksmann": 11.0,
     "Édouard Philippe": 20.0,
     "Bruno Retailleau": 11.0,
@@ -3610,7 +3445,7 @@
     "Éric Zemmour": 4.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 86.0
   },
   {
    "sondeur": "Ifop",
@@ -3620,7 +3455,6 @@
    "source": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10211-pres-iv-ifop-le-figaro-25-juin.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 13.0,
     "Fabien Roussel": 2.5,
     "Marine Tondelier": 3.5,
     "Raphaël Glucksmann": 8.0,
@@ -3632,7 +3466,7 @@
     "David Lisnard": 2.0
    },
    "section": "Premier semestre 2026",
-   "total_brut": 100.0
+   "total_brut": 87.0
   },
   {
    "sondeur": "Ifop",
@@ -7985,6 +7819,70 @@
    "total_brut": 100.0
   },
   {
+   "sondeur": "Odoxa",
+   "debut": "2026-12-02",
+   "fin": "2026-12-03",
+   "echantillon": 1032,
+   "source": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/",
+   "scores": {
+    "Nathalie Arthaud": 0.5,
+    "Jean-Luc Mélenchon": 19.5,
+    "Fabien Roussel": 1.0,
+    "Marine Tondelier": 2.0,
+    "Raphaël Glucksmann": 11.5,
+    "Édouard Philippe": 9.0,
+    "David Lisnard": 17.5,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 30.5,
+    "Éric Zemmour": 3.5,
+    "Teddy Riner": 3.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Odoxa",
+   "debut": "2026-12-02",
+   "fin": "2026-12-03",
+   "echantillon": 1032,
+   "source": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/",
+   "scores": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 21.0,
+    "Fabien Roussel": 1.0,
+    "Marine Tondelier": 1.5,
+    "Raphaël Glucksmann": 13.0,
+    "Édouard Philippe": 15.5,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 37.0,
+    "Éric Zemmour": 5.0,
+    "Teddy Riner": 3.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Odoxa",
+   "debut": "2026-12-02",
+   "fin": "2026-12-03",
+   "echantillon": 1032,
+   "source": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/",
+   "scores": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 21.0,
+    "Fabien Roussel": 1.0,
+    "Marine Tondelier": 1.5,
+    "Raphaël Glucksmann": 14.0,
+    "David Lisnard": 20.0,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 31.5,
+    "Éric Zemmour": 4.5,
+    "Teddy Riner": 3.5
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
    "sondeur": "Harris",
    "debut": "2026-12-02",
    "fin": "2026-12-03",
@@ -8387,7 +8285,7 @@
     "Jean-Luc Mélenchon": 33.0,
     "Jordan Bardella": 67.0
    },
-   "section": "Hypothèse Mélenchon – Bardella",
+   "section": "Hypothèse – Bardella",
    "total_brut": 100.0
   },
   {
@@ -8491,7 +8389,7 @@
     "Jean-Luc Mélenchon": 26.0,
     "Jordan Bardella": 74.0
    },
-   "section": "Hypothèse Mélenchon – Bardella",
+   "section": "Hypothèse – Bardella",
    "total_brut": 100.0
   },
   {
@@ -8569,7 +8467,7 @@
     "Jean-Luc Mélenchon": 28.5,
     "Jordan Bardella": 71.5
    },
-   "section": "Hypothèse Mélenchon – Bardella",
+   "section": "Hypothèse – Bardella",
    "total_brut": 100.0
   },
   {
@@ -8673,7 +8571,7 @@
     "Jean-Luc Mélenchon": 32.0,
     "Jordan Bardella": 68.0
    },
-   "section": "Hypothèse Mélenchon – Bardella",
+   "section": "Hypothèse – Bardella",
    "total_brut": 100.0
   },
   {
@@ -9245,7 +9143,7 @@
     "Jean-Luc Mélenchon": 39.0,
     "Édouard Philippe": 61.0
    },
-   "section": "Hypothèse Mélenchon – Philippe",
+   "section": "Hypothèse – Philippe",
    "total_brut": 100.0
   },
   {
@@ -9440,7 +9338,7 @@
     "Jean-Luc Mélenchon": 34.0,
     "Édouard Philippe": 66.0
    },
-   "section": "Hypothèse Mélenchon – Philippe",
+   "section": "Hypothèse – Philippe",
    "total_brut": 100.0
   },
   {
@@ -9804,7 +9702,7 @@
     "Jean-Luc Mélenchon": 39.0,
     "Édouard Philippe": 61.0
    },
-   "section": "Hypothèse Mélenchon – Philippe",
+   "section": "Hypothèse – Philippe",
    "total_brut": 100.0
   },
   {
@@ -9951,6 +9849,32 @@
    "total_brut": 100.0
   },
   {
+   "sondeur": "Odoxa",
+   "debut": "2026-12-02",
+   "fin": "2026-12-03",
+   "echantillon": 2103,
+   "source": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/",
+   "scores": {
+    "Raphaël Glucksmann": 46.0,
+    "Marine Le Pen": 54.0
+   },
+   "section": "Hypothèse Glucksmann – Le Pen",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Odoxa",
+   "debut": "2026-12-02",
+   "fin": "2026-12-03",
+   "echantillon": 1302,
+   "source": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/",
+   "scores": {
+    "David Lisnard": 53.0,
+    "Marine Le Pen": 47.0
+   },
+   "section": "Hypothèse Lisnard – Le Pen",
+   "total_brut": 100.0
+  },
+  {
    "sondeur": "Harris",
    "debut": "2026-12-02",
    "fin": "2026-12-03",
@@ -9964,6 +9888,19 @@
    "total_brut": 100.0
   },
   {
+   "sondeur": "Odoxa",
+   "debut": "2026-12-02",
+   "fin": "2026-12-03",
+   "echantillon": 1302,
+   "source": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/",
+   "scores": {
+    "Jean-Luc Mélenchon": 36.0,
+    "Marine Le Pen": 64.0
+   },
+   "section": "Hypothèse Mélenchon – Le Pen",
+   "total_brut": 100.0
+  },
+  {
    "sondeur": "Harris",
    "debut": "2026-12-02",
    "fin": "2026-12-03",
@@ -9974,6 +9911,19 @@
     "Marine Le Pen": 69.0
    },
    "section": "Hypothèse Mélenchon – Le Pen",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Odoxa",
+   "debut": "2026-12-02",
+   "fin": "2026-12-03",
+   "echantillon": 1302,
+   "source": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/",
+   "scores": {
+    "Édouard Philippe": 46.5,
+    "Marine Le Pen": 53.5
+   },
+   "section": "Hypothèse Philippe – Le Pen",
    "total_brut": 100.0
   }
  ],
