@@ -3,8 +3,8 @@
  "date_premier_tour": "2027-04-18",
  "date_second_tour": "2027-05-02",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
- "source_revision": 242065178,
- "recupere_le": "2026-12-08",
+ "source_revision": 242099301,
+ "recupere_le": "2026-12-09",
  "licence": "CC BY-SA 4.0 — contributeurs de Wikipédia",
  "ajouts": {
   "fichier": "data/polls/2027-ajouts.json",
@@ -6565,11 +6565,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI",
    "debut": "2026-10-27",
    "fin": "2026-10-29",
    "echantillon": 1501,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 18.0,
@@ -6588,11 +6588,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI",
    "debut": "2026-10-27",
    "fin": "2026-10-29",
    "echantillon": 1501,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 17.5,
@@ -6610,11 +6610,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI",
    "debut": "2026-10-27",
    "fin": "2026-10-29",
    "echantillon": 1501,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 17.5,
@@ -6631,11 +6631,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI",
    "debut": "2026-10-27",
    "fin": "2026-10-29",
    "echantillon": 1501,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 17.5,
@@ -6652,91 +6652,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
-   "debut": "2026-11-02",
-   "fin": "2026-11-04",
-   "echantillon": 1834,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf",
-   "scores": {
-    "Nathalie Arthaud": 0.5,
-    "Jean-Luc Mélenchon": 18.0,
-    "Fabien Roussel": 3.0,
-    "Marine Tondelier": 3.0,
-    "Raphaël Glucksmann": 13.0,
-    "Édouard Philippe": 19.0,
-    "Nicolas Dupont-Aignan": 1.5,
-    "Marine Le Pen": 37.0,
-    "Éric Zemmour": 5.0
-   },
-   "section": "Octobre-décembre 2026",
-   "total_brut": 100.0
-  },
-  {
-   "sondeur": "Ifop",
-   "debut": "2026-11-02",
-   "fin": "2026-11-04",
-   "echantillon": 1834,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf",
-   "scores": {
-    "Nathalie Arthaud": 0.5,
-    "Jean-Luc Mélenchon": 18.0,
-    "Fabien Roussel": 3.0,
-    "Marine Tondelier": 3.5,
-    "Raphaël Glucksmann": 17.0,
-    "Bruno Retailleau": 14.0,
-    "Nicolas Dupont-Aignan": 2.0,
-    "Marine Le Pen": 38.0,
-    "Éric Zemmour": 4.0
-   },
-   "section": "Octobre-décembre 2026",
-   "total_brut": 100.0
-  },
-  {
-   "sondeur": "Ifop",
-   "debut": "2026-11-02",
-   "fin": "2026-11-04",
-   "echantillon": 1834,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf",
-   "scores": {
-    "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 17.0,
-    "Fabien Roussel": 3.5,
-    "Marine Tondelier": 3.5,
-    "Raphaël Glucksmann": 18.0,
-    "David Lisnard": 14.0,
-    "Nicolas Dupont-Aignan": 2.0,
-    "Marine Le Pen": 37.0,
-    "Éric Zemmour": 4.0
-   },
-   "section": "Octobre-décembre 2026",
-   "total_brut": 100.0
-  },
-  {
-   "sondeur": "Ifop",
-   "debut": "2026-11-02",
-   "fin": "2026-11-04",
-   "echantillon": 1834,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf",
-   "scores": {
-    "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 18.0,
-    "Fabien Roussel": 3.0,
-    "Marine Tondelier": 3.0,
-    "Raphaël Glucksmann": 16.0,
-    "Gabriel Attal": 13.0,
-    "Nicolas Dupont-Aignan": 3.0,
-    "Marine Le Pen": 38.0,
-    "Éric Zemmour": 5.0
-   },
-   "section": "Octobre-décembre 2026",
-   "total_brut": 100.0
-  },
-  {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-11-03",
    "fin": "2026-11-05",
    "echantillon": 2101,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 19.0,
@@ -6755,11 +6675,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-11-03",
    "fin": "2026-11-05",
    "echantillon": 2101,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 19.0,
@@ -6778,11 +6698,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-11-03",
    "fin": "2026-11-05",
    "echantillon": 2101,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 18.0,
@@ -6800,11 +6720,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-11-03",
    "fin": "2026-11-05",
    "echantillon": 2101,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 19.0,
@@ -6821,11 +6741,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-11-03",
    "fin": "2026-11-05",
    "echantillon": 2101,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 19.0,
@@ -6842,11 +6762,91 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "OpinionWay",
+   "sondeur": "Ifop pour Sud Radio",
+   "debut": "2026-11-04",
+   "fin": "2026-11-05",
+   "echantillon": 1834,
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf",
+   "scores": {
+    "Nathalie Arthaud": 0.5,
+    "Jean-Luc Mélenchon": 18.0,
+    "Fabien Roussel": 3.0,
+    "Marine Tondelier": 3.0,
+    "Raphaël Glucksmann": 13.0,
+    "Édouard Philippe": 19.0,
+    "Nicolas Dupont-Aignan": 1.5,
+    "Marine Le Pen": 37.0,
+    "Éric Zemmour": 5.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop pour Sud Radio",
+   "debut": "2026-11-04",
+   "fin": "2026-11-05",
+   "echantillon": 1834,
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf",
+   "scores": {
+    "Nathalie Arthaud": 0.5,
+    "Jean-Luc Mélenchon": 18.0,
+    "Fabien Roussel": 3.0,
+    "Marine Tondelier": 3.5,
+    "Raphaël Glucksmann": 17.0,
+    "Bruno Retailleau": 14.0,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 38.0,
+    "Éric Zemmour": 4.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop pour Sud Radio",
+   "debut": "2026-11-04",
+   "fin": "2026-11-05",
+   "echantillon": 1834,
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf",
+   "scores": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 17.0,
+    "Fabien Roussel": 3.5,
+    "Marine Tondelier": 3.5,
+    "Raphaël Glucksmann": 18.0,
+    "David Lisnard": 14.0,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 37.0,
+    "Éric Zemmour": 4.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop pour Sud Radio",
+   "debut": "2026-11-04",
+   "fin": "2026-11-05",
+   "echantillon": 1834,
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf",
+   "scores": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 18.0,
+    "Fabien Roussel": 3.0,
+    "Marine Tondelier": 3.0,
+    "Raphaël Glucksmann": 16.0,
+    "Gabriel Attal": 13.0,
+    "Nicolas Dupont-Aignan": 3.0,
+    "Marine Le Pen": 38.0,
+    "Éric Zemmour": 5.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "OpinionWay pour Les Echos et Radio Classique",
    "debut": "2026-11-09",
    "fin": "2026-11-10",
    "echantillon": 982,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 17.0,
@@ -6865,11 +6865,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "OpinionWay",
+   "sondeur": "OpinionWay pour Les Echos et Radio Classique",
    "debut": "2026-11-09",
    "fin": "2026-11-10",
    "echantillon": 982,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 16.0,
@@ -6887,11 +6887,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "OpinionWay",
+   "sondeur": "OpinionWay pour Les Echos et Radio Classique",
    "debut": "2026-11-09",
    "fin": "2026-11-10",
    "echantillon": 982,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 16.0,
@@ -6909,11 +6909,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Cluster17",
+   "sondeur": "Cluster17 pour Politico",
    "debut": "2026-11-09",
    "fin": "2026-11-10",
    "echantillon": 1164,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 20.0,
@@ -6931,11 +6931,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Cluster17",
+   "sondeur": "Cluster17 pour Politico",
    "debut": "2026-11-09",
    "fin": "2026-11-10",
    "echantillon": 1164,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 20.5,
@@ -6953,11 +6953,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Cluster17",
+   "sondeur": "Cluster17 pour Politico",
    "debut": "2026-11-09",
    "fin": "2026-11-10",
    "echantillon": 1164,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 20.5,
@@ -6975,11 +6975,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Cluster17",
+   "sondeur": "Cluster17 pour Politico",
    "debut": "2026-11-09",
    "fin": "2026-11-10",
    "echantillon": 1164,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 19.0,
@@ -7004,11 +7004,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "OpinionWay",
+   "sondeur": "OpinionWay pour CNews",
    "debut": "2026-11-10",
    "fin": "2026-11-12",
    "echantillon": 964,
-   "source": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf",
+   "source": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 16.0,
@@ -7029,11 +7029,11 @@
    "total_brut": 100.5
   },
   {
-   "sondeur": "OpinionWay",
+   "sondeur": "OpinionWay pour CNews",
    "debut": "2026-11-10",
    "fin": "2026-11-12",
    "echantillon": 964,
-   "source": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf",
+   "source": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 16.0,
@@ -7053,11 +7053,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV",
    "debut": "2026-11-12",
    "fin": "2026-11-13",
    "echantillon": 1500,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 17.0,
@@ -7075,11 +7075,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV",
    "debut": "2026-11-12",
    "fin": "2026-11-13",
    "echantillon": 1500,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 17.5,
@@ -7097,11 +7097,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV",
    "debut": "2026-11-12",
    "fin": "2026-11-13",
    "echantillon": 1500,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 17.5,
@@ -7119,11 +7119,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV",
    "debut": "2026-11-12",
    "fin": "2026-11-13",
    "echantillon": 1500,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 17.5,
@@ -7141,11 +7141,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV",
    "debut": "2026-11-12",
    "fin": "2026-11-13",
    "echantillon": 1500,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 18.5,
@@ -7162,11 +7162,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV",
    "debut": "2026-11-12",
    "fin": "2026-11-13",
    "echantillon": 1500,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 17.0,
@@ -7187,7 +7187,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour TF1 - LCI , Le Figaro et Sud Radio",
    "debut": "2026-11-13",
    "fin": "2026-11-16",
    "echantillon": 1690,
@@ -7214,7 +7214,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour TF1 - LCI , Le Figaro et Sud Radio",
    "debut": "2026-11-13",
    "fin": "2026-11-16",
    "echantillon": 1690,
@@ -7237,7 +7237,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour TF1 - LCI , Le Figaro et Sud Radio",
    "debut": "2026-11-13",
    "fin": "2026-11-16",
    "echantillon": 1690,
@@ -7259,7 +7259,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour TF1 - LCI , Le Figaro et Sud Radio",
    "debut": "2026-11-13",
    "fin": "2026-11-16",
    "echantillon": 1690,
@@ -7281,7 +7281,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour TF1 - LCI , Le Figaro et Sud Radio",
    "debut": "2026-11-13",
    "fin": "2026-11-16",
    "echantillon": 1690,
@@ -7302,7 +7302,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour TF1 - LCI , Le Figaro et Sud Radio",
    "debut": "2026-11-13",
    "fin": "2026-11-16",
    "echantillon": 1690,
@@ -7323,11 +7323,11 @@
    "total_brut": 101.0
   },
   {
-   "sondeur": "YouGov",
+   "sondeur": "YouGov pour Le HuffPost",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
    "echantillon": 952,
-   "source": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
+   "source": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 19.0,
@@ -7346,11 +7346,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "YouGov",
+   "sondeur": "YouGov pour Le HuffPost",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
    "echantillon": 952,
-   "source": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
+   "source": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 19.0,
@@ -7368,11 +7368,11 @@
    "total_brut": 101.0
   },
   {
-   "sondeur": "YouGov",
+   "sondeur": "YouGov pour Le HuffPost",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
    "echantillon": 952,
-   "source": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
+   "source": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 19.0,
@@ -7390,11 +7390,11 @@
    "total_brut": 101.0
   },
   {
-   "sondeur": "YouGov",
+   "sondeur": "YouGov pour Le HuffPost",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
    "echantillon": 952,
-   "source": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
+   "source": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 22.0,
@@ -7409,11 +7409,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "YouGov",
+   "sondeur": "YouGov pour Le HuffPost",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
    "echantillon": 952,
-   "source": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
+   "source": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 17.0,
@@ -7434,11 +7434,11 @@
    "total_brut": 102.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 , RTL et L’Express",
    "debut": "2026-11-18",
    "fin": "2026-11-19",
    "echantillon": 2088,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 18.0,
@@ -7459,11 +7459,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 , RTL et L’Express",
    "debut": "2026-11-18",
    "fin": "2026-11-19",
    "echantillon": 2088,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 19.0,
@@ -7483,11 +7483,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 , RTL et L’Express",
    "debut": "2026-11-18",
    "fin": "2026-11-19",
    "echantillon": 2088,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 19.0,
@@ -7507,11 +7507,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "OpinionWay",
+   "sondeur": "OpinionWay pour RCF et La Vie",
    "debut": "2026-11-25",
    "fin": "2026-11-26",
    "echantillon": 912,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 16.0,
@@ -7532,11 +7532,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "OpinionWay",
+   "sondeur": "OpinionWay pour CNews",
    "debut": "2026-11-25",
    "fin": "2026-11-26",
    "echantillon": 912,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 16.0,
@@ -7558,11 +7558,11 @@
    "total_brut": 100.5
   },
   {
-   "sondeur": "Cluster 17",
+   "sondeur": "Cluster 17 pour Politico",
    "debut": "2026-11-24",
    "fin": "2026-11-26",
    "echantillon": 1534,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 22.0,
@@ -7578,11 +7578,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Cluster 17",
+   "sondeur": "Cluster 17 pour Politico",
    "debut": "2026-11-24",
    "fin": "2026-11-26",
    "echantillon": 1534,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 22.0,
@@ -7598,11 +7598,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Cluster 17",
+   "sondeur": "Cluster 17 pour Politico",
    "debut": "2026-11-24",
    "fin": "2026-11-26",
    "echantillon": 1534,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 21.0,
@@ -7619,11 +7619,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Cluster 17",
+   "sondeur": "Cluster 17 pour Politico",
    "debut": "2026-11-24",
    "fin": "2026-11-26",
    "echantillon": 1534,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 21.0,
@@ -7643,11 +7643,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Cluster 17",
+   "sondeur": "Cluster 17 pour Politico",
    "debut": "2026-11-24",
    "fin": "2026-11-26",
    "echantillon": 1534,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 20.0,
@@ -7670,11 +7670,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 17.0,
@@ -7697,11 +7697,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 17.5,
@@ -7721,11 +7721,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 17.5,
@@ -7743,11 +7743,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.5,
     "Jean-Luc Mélenchon": 20.0,
@@ -7762,11 +7762,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 20.0,
@@ -7781,11 +7781,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 21.0,
@@ -7800,11 +7800,11 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
-   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
+   "source": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 20.0,
@@ -8026,7 +8026,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ipsos",
+   "sondeur": "Ipsos pour Le Monde , CEVIPOF , Fondation Jean-Jaurès et Institut Montaigne",
    "debut": "2026-11-26",
    "fin": "2026-12-03",
    "echantillon": 12490,
@@ -8052,7 +8052,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ipsos",
+   "sondeur": "Ipsos pour Le Monde , CEVIPOF , Fondation Jean-Jaurès et Institut Montaigne",
    "debut": "2026-11-26",
    "fin": "2026-12-03",
    "echantillon": 12490,
@@ -8075,7 +8075,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ipsos",
+   "sondeur": "Ipsos pour Le Monde , CEVIPOF , Fondation Jean-Jaurès et Institut Montaigne",
    "debut": "2026-11-26",
    "fin": "2026-12-03",
    "echantillon": 12490,
@@ -8098,7 +8098,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ipsos",
+   "sondeur": "Ipsos pour Le Monde , CEVIPOF , Fondation Jean-Jaurès et Institut Montaigne",
    "debut": "2026-11-26",
    "fin": "2026-12-03",
    "echantillon": 12490,
@@ -8121,7 +8121,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ipsos",
+   "sondeur": "Ipsos pour Le Monde , CEVIPOF , Fondation Jean-Jaurès et Institut Montaigne",
    "debut": "2026-11-26",
    "fin": "2026-12-03",
    "echantillon": 12490,
