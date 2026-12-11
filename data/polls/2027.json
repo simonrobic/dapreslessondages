@@ -3,8 +3,8 @@
  "date_premier_tour": "2027-04-18",
  "date_second_tour": "2027-05-02",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
- "source_revision": 242115201,
- "recupere_le": "2026-12-09",
+ "source_revision": 242162891,
+ "recupere_le": "2026-12-11",
  "licence": "CC BY-SA 4.0 — contributeurs de Wikipédia",
  "ajouts": {
   "fichier": "data/polls/2027-ajouts.json",
@@ -8308,6 +8308,185 @@
    },
    "section": "Octobre-décembre 2026",
    "total_brut": 100.0
+  },
+  {
+   "sondeur": "OpinionWay pour Les Échos et Radio Classique",
+   "debut": "2026-12-08",
+   "fin": "2026-12-09",
+   "echantillon": 945,
+   "source": "https://www.lesechos.fr/elections/presidentielle/sondage-presidentielle-2027-tous-les-resultats-du-barometre-presitrack-2250959",
+   "scores": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 18.0,
+    "Fabien Roussel": 1.0,
+    "Marine Tondelier": 1.0,
+    "Raphaël Glucksmann": 12.0,
+    "Gabriel Attal": 2.0,
+    "Édouard Philippe": 7.0,
+    "Dominique de Villepin": 1.0,
+    "Bruno Retailleau": 3.0,
+    "David Lisnard": 16.0,
+    "Nicolas Dupont-Aignan": 1.0,
+    "Marine Le Pen": 34.0,
+    "Éric Zemmour": 3.0,
+    "Teddy Riner": 0.5
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.5
+  },
+  {
+   "sondeur": "OpinionWay pour Les Échos et Radio Classique",
+   "debut": "2026-12-08",
+   "fin": "2026-12-09",
+   "echantillon": 945,
+   "source": "https://www.lesechos.fr/elections/presidentielle/sondage-presidentielle-2027-tous-les-resultats-du-barometre-presitrack-2250959",
+   "scores": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 17.0,
+    "Fabien Roussel": 1.0,
+    "Marine Tondelier": 1.0,
+    "Raphaël Glucksmann": 12.0,
+    "Édouard Philippe": 9.0,
+    "Dominique de Villepin": 2.0,
+    "Bruno Retailleau": 3.0,
+    "David Lisnard": 16.0,
+    "Nicolas Dupont-Aignan": 1.0,
+    "Marine Le Pen": 34.0,
+    "Éric Zemmour": 3.0,
+    "Teddy Riner": 1.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 101.0
+  },
+  {
+   "sondeur": "OpinionWay pour Les Échos et Radio Classique",
+   "debut": "2026-12-08",
+   "fin": "2026-12-09",
+   "echantillon": 945,
+   "source": "https://www.lesechos.fr/elections/presidentielle/sondage-presidentielle-2027-tous-les-resultats-du-barometre-presitrack-2250959",
+   "scores": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 18.0,
+    "Fabien Roussel": 2.0,
+    "Raphaël Glucksmann": 12.0,
+    "Édouard Philippe": 8.0,
+    "Dominique de Villepin": 2.0,
+    "David Lisnard": 18.0,
+    "Nicolas Dupont-Aignan": 1.0,
+    "Marine Le Pen": 35.0,
+    "Éric Zemmour": 3.0,
+    "Teddy Riner": 0.5
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.5
+  },
+  {
+   "sondeur": "Ifop pour LCI et Sud Radio",
+   "debut": "2026-12-07",
+   "fin": "2026-12-09",
+   "echantillon": 1884,
+   "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+   "scores": {
+    "Nathalie Arthaud": 0.0,
+    "Jean-Luc Mélenchon": 18.0,
+    "Fabien Roussel": 2.0,
+    "Marine Tondelier": 1.5,
+    "Raphaël Glucksmann": 10.0,
+    "Gabriel Attal": 3.0,
+    "Édouard Philippe": 7.0,
+    "Dominique de Villepin": 1.5,
+    "Bruno Retailleau": 2.0,
+    "David Lisnard": 17.0,
+    "Nicolas Dupont-Aignan": 1.5,
+    "Marine Le Pen": 31.0,
+    "Éric Zemmour": 3.0,
+    "Natacha Polony": 1.0,
+    "Teddy Riner": 1.5
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop pour LCI et Sud Radio",
+   "debut": "2026-12-07",
+   "fin": "2026-12-09",
+   "echantillon": 1884,
+   "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+   "scores": {
+    "Nathalie Arthaud": 0.5,
+    "Jean-Luc Mélenchon": 18.5,
+    "Fabien Roussel": 2.0,
+    "Raphaël Glucksmann": 11.0,
+    "Gabriel Attal": 3.0,
+    "Édouard Philippe": 7.0,
+    "Dominique de Villepin": 2.0,
+    "Bruno Retailleau": 2.0,
+    "David Lisnard": 18.0,
+    "Nicolas Dupont-Aignan": 1.0,
+    "Marine Le Pen": 32.0,
+    "Éric Zemmour": 3.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop pour LCI et Sud Radio",
+   "debut": "2026-12-07",
+   "fin": "2026-12-09",
+   "echantillon": 1884,
+   "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+   "scores": {
+    "Nathalie Arthaud": 0.5,
+    "Jean-Luc Mélenchon": 18.5,
+    "Fabien Roussel": 2.0,
+    "Raphaël Glucksmann": 12.0,
+    "Édouard Philippe": 9.0,
+    "Dominique de Villepin": 3.0,
+    "David Lisnard": 19.0,
+    "Nicolas Dupont-Aignan": 1.0,
+    "Marine Le Pen": 32.0,
+    "Éric Zemmour": 3.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop pour LCI et Sud Radio",
+   "debut": "2026-12-07",
+   "fin": "2026-12-09",
+   "echantillon": 1884,
+   "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+   "scores": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 20.0,
+    "Fabien Roussel": 3.5,
+    "Raphaël Glucksmann": 15.5,
+    "Édouard Philippe": 17.0,
+    "Nicolas Dupont-Aignan": 3.0,
+    "Marine Le Pen": 35.0,
+    "Éric Zemmour": 5.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop pour LCI et Sud Radio",
+   "debut": "2026-12-07",
+   "fin": "2026-12-09",
+   "echantillon": 1884,
+   "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+   "scores": {
+    "Nathalie Arthaud": 0.5,
+    "Jean-Luc Mélenchon": 21.0,
+    "Fabien Roussel": 3.0,
+    "Raphaël Glucksmann": 15.0,
+    "David Lisnard": 23.0,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 32.0,
+    "Éric Zemmour": 3.5
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
   }
  ],
  "second_tour": [
@@ -10088,6 +10267,58 @@
    "scores": {
     "Édouard Philippe": 46.5,
     "Marine Le Pen": 53.5
+   },
+   "section": "Hypothèse Philippe – Le Pen",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop",
+   "debut": "2026-12-07",
+   "fin": "2026-12-09",
+   "echantillon": 1884,
+   "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+   "scores": {
+    "Raphaël Glucksmann": 44.0,
+    "Marine Le Pen": 56.0
+   },
+   "section": "Hypothèse Glucksmann – Le Pen",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop",
+   "debut": "2026-12-07",
+   "fin": "2026-12-09",
+   "echantillon": 1884,
+   "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+   "scores": {
+    "David Lisnard": 50.0,
+    "Marine Le Pen": 50.0
+   },
+   "section": "Hypothèse Lisnard – Le Pen",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop",
+   "debut": "2026-12-07",
+   "fin": "2026-12-09",
+   "echantillon": 1884,
+   "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+   "scores": {
+    "Jean-Luc Mélenchon": 33.0,
+    "Marine Le Pen": 67.0
+   },
+   "section": "Hypothèse Mélenchon – Le Pen",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop",
+   "debut": "2026-12-07",
+   "fin": "2026-12-09",
+   "echantillon": 1884,
+   "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+   "scores": {
+    "Édouard Philippe": 43.0,
+    "Marine Le Pen": 57.0
    },
    "section": "Hypothèse Philippe – Le Pen",
    "total_brut": 100.0
