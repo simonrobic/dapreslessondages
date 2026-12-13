@@ -3,7 +3,7 @@
  "date_premier_tour": "2027-04-18",
  "date_second_tour": "2027-05-02",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
- "source_revision": 242227225,
+ "source_revision": 242272994,
  "recupere_le": "2026-12-13",
  "licence": "CC BY-SA 4.0 — contributeurs de Wikipédia",
  "ajouts": {
@@ -8314,7 +8314,7 @@
    "debut": "2026-12-08",
    "fin": "2026-12-09",
    "echantillon": 945,
-   "source": "https://www.lesechos.fr/elections/presidentielle/sondage-presidentielle-2027-tous-les-resultats-du-barometre-presitrack-2250959",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 18.0,
@@ -8339,7 +8339,7 @@
    "debut": "2026-12-08",
    "fin": "2026-12-09",
    "echantillon": 945,
-   "source": "https://www.lesechos.fr/elections/presidentielle/sondage-presidentielle-2027-tous-les-resultats-du-barometre-presitrack-2250959",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 17.0,
@@ -8363,7 +8363,7 @@
    "debut": "2026-12-08",
    "fin": "2026-12-09",
    "echantillon": 945,
-   "source": "https://www.lesechos.fr/elections/presidentielle/sondage-presidentielle-2027-tous-les-resultats-du-barometre-presitrack-2250959",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10424-pres-presitrack-vague-5-opinionway-10-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 18.0,
@@ -8385,7 +8385,7 @@
    "debut": "2026-12-07",
    "fin": "2026-12-09",
    "echantillon": 1884,
-   "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.0,
     "Jean-Luc Mélenchon": 18.0,
@@ -8411,7 +8411,7 @@
    "debut": "2026-12-07",
    "fin": "2026-12-09",
    "echantillon": 1884,
-   "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 18.5,
@@ -8434,7 +8434,7 @@
    "debut": "2026-12-07",
    "fin": "2026-12-09",
    "echantillon": 1884,
-   "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 18.5,
@@ -8455,7 +8455,7 @@
    "debut": "2026-12-07",
    "fin": "2026-12-09",
    "echantillon": 1884,
-   "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 20.0,
@@ -8474,7 +8474,7 @@
    "debut": "2026-12-07",
    "fin": "2026-12-09",
    "echantillon": 1884,
-   "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 21.0,
@@ -8493,7 +8493,7 @@
    "debut": "2026-12-10",
    "fin": "2026-12-11",
    "echantillon": 1420,
-   "source": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 17.0,
@@ -8519,7 +8519,7 @@
    "debut": "2026-12-10",
    "fin": "2026-12-11",
    "echantillon": 1420,
-   "source": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.5,
     "Jean-Luc Mélenchon": 18.5,
@@ -8539,7 +8539,7 @@
    "debut": "2026-12-10",
    "fin": "2026-12-11",
    "echantillon": 1420,
-   "source": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 20.0,
@@ -8559,7 +8559,7 @@
    "debut": "2026-12-10",
    "fin": "2026-12-11",
    "echantillon": 1420,
-   "source": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 19.0,
@@ -8578,7 +8578,7 @@
    "debut": "2026-12-10",
    "fin": "2026-12-11",
    "echantillon": 1420,
-   "source": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 19.0,
@@ -10380,7 +10380,7 @@
    "debut": "2026-12-07",
    "fin": "2026-12-09",
    "echantillon": 1884,
-   "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
    "scores": {
     "Raphaël Glucksmann": 44.0,
     "Marine Le Pen": 56.0
@@ -10393,7 +10393,7 @@
    "debut": "2026-12-07",
    "fin": "2026-12-09",
    "echantillon": 1884,
-   "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
    "scores": {
     "David Lisnard": 50.0,
     "Marine Le Pen": 50.0
@@ -10406,7 +10406,7 @@
    "debut": "2026-12-07",
    "fin": "2026-12-09",
    "echantillon": 1884,
-   "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
    "scores": {
     "Jean-Luc Mélenchon": 33.0,
     "Marine Le Pen": 67.0
@@ -10419,7 +10419,7 @@
    "debut": "2026-12-07",
    "fin": "2026-12-09",
    "echantillon": 1884,
-   "source": "https://www.ifopgroup.com/article/les-intentions-de-vote-a-lelection-presidentielle-6/",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf",
    "scores": {
     "Édouard Philippe": 43.0,
     "Marine Le Pen": 57.0
@@ -10432,7 +10432,7 @@
    "debut": "2026-12-10",
    "fin": "2026-12-11",
    "echantillon": 1420,
-   "source": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
    "scores": {
     "Raphaël Glucksmann": 44.0,
     "Marine Le Pen": 56.0
@@ -10445,7 +10445,7 @@
    "debut": "2026-12-10",
    "fin": "2026-12-11",
    "echantillon": 1420,
-   "source": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
    "scores": {
     "David Lisnard": 50.5,
     "Marine Le Pen": 49.5
@@ -10458,7 +10458,7 @@
    "debut": "2026-12-10",
    "fin": "2026-12-11",
    "echantillon": 1420,
-   "source": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
    "scores": {
     "Jean-Luc Mélenchon": 32.5,
     "Marine Le Pen": 67.5
@@ -10471,7 +10471,7 @@
    "debut": "2026-12-10",
    "fin": "2026-12-11",
    "echantillon": 1420,
-   "source": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf",
    "scores": {
     "Édouard Philippe": 44.0,
     "Marine Le Pen": 56.0
@@ -10580,6 +10580,10 @@
   {
    "date": "2026-11-21",
    "texte": "François Ruffin, président de Debout ! (D!), retire sa candidature"
+  },
+  {
+   "date": "2026-12-13",
+   "texte": "Marine Tondelier, secrétaire nationale des Écologistes (LE), retire sa candidature et se rallie à Jean-Luc Mélenchon, à la suite de l'approbation de l'accord avec la France insoumise (LFI) par les militants écologistes"
   }
  ]
 }
