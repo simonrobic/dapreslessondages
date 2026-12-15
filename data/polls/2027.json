@@ -3,8 +3,8 @@
  "date_premier_tour": "2027-04-18",
  "date_second_tour": "2027-05-02",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
- "source_revision": 242281439,
- "recupere_le": "2026-12-14",
+ "source_revision": 242306329,
+ "recupere_le": "2026-12-15",
  "licence": "CC BY-SA 4.0 — contributeurs de Wikipédia",
  "ajouts": {
   "fichier": "data/polls/2027-ajouts.json",
@@ -8595,7 +8595,7 @@
  ],
  "second_tour": [
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour Valeurs actuelles",
    "debut": "2024-01-31",
    "fin": "2024-02-01",
    "echantillon": 1081,
@@ -8608,7 +8608,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour Valeurs actuelles",
    "debut": "2024-01-31",
    "fin": "2024-02-01",
    "echantillon": 1081,
@@ -8621,7 +8621,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour Valeurs actuelles",
    "debut": "2024-01-31",
    "fin": "2024-02-01",
    "echantillon": 1081,
@@ -8634,7 +8634,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Cluster 17",
+   "sondeur": "Cluster 17 pour Picardie Debout",
    "debut": "2024-04-02",
    "fin": "2024-04-05",
    "echantillon": 1713,
@@ -8647,7 +8647,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Cluster 17",
+   "sondeur": "Cluster 17 pour Picardie Debout",
    "debut": "2024-04-02",
    "fin": "2024-04-05",
    "echantillon": 1713,
@@ -8660,7 +8660,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour Le Figaro Magazine et Sud Radio",
    "debut": "2024-04-16",
    "fin": "2024-04-18",
    "echantillon": 1093,
@@ -8673,7 +8673,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour Le Figaro Magazine et Sud Radio",
    "debut": "2024-04-16",
    "fin": "2024-04-18",
    "echantillon": 1090,
@@ -8686,7 +8686,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour Le Figaro Magazine et Sud Radio",
    "debut": "2024-04-16",
    "fin": "2024-04-18",
    "echantillon": 1093,
@@ -8699,7 +8699,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour Le Figaro Magazine et Sud Radio",
    "debut": "2024-04-16",
    "fin": "2024-04-18",
    "echantillon": 1090,
@@ -8712,7 +8712,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour Hexagone",
    "debut": "2025-04-11",
    "fin": "2025-04-18",
    "echantillon": 9128,
@@ -8725,7 +8725,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour Hexagone",
    "debut": "2025-04-11",
    "fin": "2025-04-18",
    "echantillon": 9128,
@@ -8738,7 +8738,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour Hexagone",
    "debut": "2025-04-11",
    "fin": "2025-04-18",
    "echantillon": 9128,
@@ -8751,7 +8751,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour Hexagone",
    "debut": "2025-04-11",
    "fin": "2025-04-18",
    "echantillon": 9128,
@@ -8764,7 +8764,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Odoxa",
+   "sondeur": "Odoxa pour Public Sénat et la presse régionale",
    "debut": "2025-04-23",
    "fin": "2025-04-24",
    "echantillon": 1005,
@@ -8777,7 +8777,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Odoxa",
+   "sondeur": "Odoxa pour Public Sénat et la presse régionale",
    "debut": "2025-04-23",
    "fin": "2025-04-24",
    "echantillon": 1005,
@@ -8790,7 +8790,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour Hexagone",
    "debut": "2025-04-29",
    "fin": "2025-04-30",
    "echantillon": 1838,
@@ -8803,7 +8803,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Odoxa",
+   "sondeur": "Odoxa pour Public Sénat et la presse régionale",
    "debut": "2025-11-19",
    "fin": "2025-11-20",
    "echantillon": 776,
@@ -8816,7 +8816,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Odoxa",
+   "sondeur": "Odoxa pour Public Sénat et la presse régionale",
    "debut": "2025-11-19",
    "fin": "2025-11-20",
    "echantillon": 795,
@@ -8829,7 +8829,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Odoxa",
+   "sondeur": "Odoxa pour Public Sénat et la presse régionale",
    "debut": "2025-11-19",
    "fin": "2025-11-20",
    "echantillon": 689,
@@ -8842,7 +8842,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Odoxa",
+   "sondeur": "Odoxa pour Public Sénat et la presse régionale",
    "debut": "2025-11-19",
    "fin": "2025-11-20",
    "echantillon": 803,
@@ -8855,7 +8855,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Odoxa",
+   "sondeur": "Odoxa pour Public Sénat et la presse régionale",
    "debut": "2026-03-25",
    "fin": "2026-03-26",
    "echantillon": 812,
@@ -8868,7 +8868,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-03-25",
    "fin": "2026-03-27",
    "echantillon": 1504,
@@ -8881,7 +8881,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-03-25",
    "fin": "2026-03-27",
    "echantillon": 1504,
@@ -8894,7 +8894,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-03-25",
    "fin": "2026-03-27",
    "echantillon": 1504,
@@ -8907,7 +8907,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-03-25",
    "fin": "2026-03-27",
    "echantillon": 1504,
@@ -8920,7 +8920,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-03-25",
    "fin": "2026-03-27",
    "echantillon": 1504,
@@ -8933,7 +8933,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-03-25",
    "fin": "2026-03-27",
    "echantillon": 1504,
@@ -8946,7 +8946,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Odoxa",
+   "sondeur": "Odoxa pour Public Sénat et la presse régionale",
    "debut": "2026-05-20",
    "fin": "2026-05-21",
    "echantillon": 1005,
@@ -8959,7 +8959,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-05-25",
    "fin": "2026-05-27",
    "echantillon": 1744,
@@ -8972,7 +8972,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-05-25",
    "fin": "2026-05-27",
    "echantillon": 1744,
@@ -8985,7 +8985,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-05-25",
    "fin": "2026-05-27",
    "echantillon": 1744,
@@ -8998,7 +8998,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-05-25",
    "fin": "2026-05-27",
    "echantillon": 1744,
@@ -9011,7 +9011,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-05-25",
    "fin": "2026-05-27",
    "echantillon": 1744,
@@ -9024,7 +9024,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-05-25",
    "fin": "2026-05-27",
    "echantillon": 1744,
@@ -9037,7 +9037,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI et Le Figaro",
    "debut": "2026-07-07",
    "fin": "2026-07-08",
    "echantillon": 984,
@@ -9050,7 +9050,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-07-07",
    "fin": "2026-07-08",
    "echantillon": 1592,
@@ -9063,7 +9063,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI et Le Figaro",
    "debut": "2026-07-07",
    "fin": "2026-07-08",
    "echantillon": 984,
@@ -9076,7 +9076,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-07-07",
    "fin": "2026-07-08",
    "echantillon": 1592,
@@ -9089,7 +9089,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI et Le Figaro",
    "debut": "2026-07-07",
    "fin": "2026-07-08",
    "echantillon": 984,
@@ -9102,7 +9102,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-07-07",
    "fin": "2026-07-08",
    "echantillon": 1592,
@@ -9115,7 +9115,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-07-09",
    "fin": "2026-07-10",
    "echantillon": 1503,
@@ -9128,7 +9128,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-07-09",
    "fin": "2026-07-10",
    "echantillon": 1503,
@@ -9141,7 +9141,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-07-09",
    "fin": "2026-07-10",
    "echantillon": 1503,
@@ -9154,7 +9154,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-07-09",
    "fin": "2026-07-10",
    "echantillon": 1503,
@@ -9167,7 +9167,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-07-09",
    "fin": "2026-07-10",
    "echantillon": 1503,
@@ -9180,7 +9180,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Cluster17",
+   "sondeur": "Cluster17 pour Le Grand Continent",
    "debut": "2026-07-22",
    "fin": "2026-07-24",
    "echantillon": 1506,
@@ -9193,7 +9193,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Cluster17",
+   "sondeur": "Cluster17 pour Le Grand Continent",
    "debut": "2026-07-22",
    "fin": "2026-07-24",
    "echantillon": 1506,
@@ -9206,7 +9206,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Cluster17",
+   "sondeur": "Cluster17 pour Le Grand Continent",
    "debut": "2026-07-22",
    "fin": "2026-07-24",
    "echantillon": 1506,
@@ -9219,7 +9219,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Cluster17",
+   "sondeur": "Cluster17 pour Le Grand Continent",
    "debut": "2026-07-22",
    "fin": "2026-07-24",
    "echantillon": 1506,
@@ -9232,7 +9232,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Cluster17",
+   "sondeur": "Cluster17 pour Le Grand Continent",
    "debut": "2026-07-22",
    "fin": "2026-07-24",
    "echantillon": 1506,
@@ -9245,7 +9245,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-08-18",
    "fin": "2026-08-19",
    "echantillon": 1764,
@@ -9258,7 +9258,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-08-18",
    "fin": "2026-08-19",
    "echantillon": 1764,
@@ -9271,7 +9271,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-08-18",
    "fin": "2026-08-19",
    "echantillon": 1764,
@@ -9284,7 +9284,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
    "debut": "2026-08-24",
    "fin": "2026-08-25",
    "echantillon": 1598,
@@ -9297,7 +9297,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
    "debut": "2026-08-24",
    "fin": "2026-08-25",
    "echantillon": 1598,
@@ -9310,7 +9310,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
    "debut": "2026-08-24",
    "fin": "2026-08-25",
    "echantillon": 1598,
@@ -9323,7 +9323,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
    "debut": "2026-08-24",
    "fin": "2026-08-25",
    "echantillon": 1598,
@@ -9336,7 +9336,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
    "debut": "2026-08-24",
    "fin": "2026-08-25",
    "echantillon": 1598,
@@ -9349,7 +9349,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
    "debut": "2026-08-24",
    "fin": "2026-08-25",
    "echantillon": 1598,
@@ -9362,7 +9362,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-08-26",
    "fin": "2026-08-28",
    "echantillon": 1503,
@@ -9375,7 +9375,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-08-26",
    "fin": "2026-08-28",
    "echantillon": 1503,
@@ -9388,7 +9388,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-08-26",
    "fin": "2026-08-28",
    "echantillon": 1503,
@@ -9401,7 +9401,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-08-26",
    "fin": "2026-08-28",
    "echantillon": 1503,
@@ -9414,7 +9414,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "OpinionWay",
+   "sondeur": "OpinionWay pour Le Journal du dimanche",
    "debut": "2026-09-02",
    "fin": "2026-09-03",
    "echantillon": 1003,
@@ -9427,7 +9427,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "OpinionWay",
+   "sondeur": "OpinionWay pour Le Journal du dimanche",
    "debut": "2026-09-02",
    "fin": "2026-09-03",
    "echantillon": 1003,
@@ -9440,7 +9440,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "OpinionWay",
+   "sondeur": "OpinionWay pour Le Journal du dimanche",
    "debut": "2026-09-02",
    "fin": "2026-09-03",
    "echantillon": 1003,
@@ -9453,7 +9453,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-09-08",
    "fin": "2026-09-10",
    "echantillon": 2052,
@@ -9466,7 +9466,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "OpinionWay",
+   "sondeur": "OpinionWay pour CNews",
    "debut": "2026-09-09",
    "fin": "2026-09-10",
    "echantillon": 1001,
@@ -9479,7 +9479,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-09-08",
    "fin": "2026-09-10",
    "echantillon": 2052,
@@ -9492,7 +9492,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "OpinionWay",
+   "sondeur": "OpinionWay pour CNews",
    "debut": "2026-09-09",
    "fin": "2026-09-10",
    "echantillon": 1001,
@@ -9505,7 +9505,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-09-08",
    "fin": "2026-09-10",
    "echantillon": 2052,
@@ -9518,7 +9518,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "YouGov",
+   "sondeur": "YouGov pour Le HuffPost",
    "debut": "2026-09-17",
    "fin": "2026-09-21",
    "echantillon": 1103,
@@ -9531,7 +9531,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "YouGov",
+   "sondeur": "YouGov pour Le HuffPost",
    "debut": "2026-09-17",
    "fin": "2026-09-21",
    "echantillon": 1103,
@@ -9544,7 +9544,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "YouGov",
+   "sondeur": "YouGov pour Le HuffPost",
    "debut": "2026-09-17",
    "fin": "2026-09-21",
    "echantillon": 1103,
@@ -9557,7 +9557,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "YouGov",
+   "sondeur": "YouGov pour Le HuffPost",
    "debut": "2026-09-17",
    "fin": "2026-09-21",
    "echantillon": 1103,
@@ -9570,7 +9570,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "YouGov",
+   "sondeur": "YouGov pour Le HuffPost",
    "debut": "2026-09-17",
    "fin": "2026-09-21",
    "echantillon": 1103,
@@ -9583,7 +9583,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "YouGov",
+   "sondeur": "YouGov pour Le HuffPost",
    "debut": "2026-09-17",
    "fin": "2026-09-21",
    "echantillon": 1103,
@@ -9596,7 +9596,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-09-22",
    "fin": "2026-09-24",
    "echantillon": 1974,
@@ -9609,7 +9609,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-09-22",
    "fin": "2026-09-24",
    "echantillon": 1974,
@@ -9622,7 +9622,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Odoxa",
+   "sondeur": "Odoxa pour la presse régionale , Public Sénat et Le Nouvel Obs",
    "debut": "2026-09-24",
    "fin": "2026-10-07",
    "echantillon": 12005,
@@ -9635,7 +9635,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Odoxa",
+   "sondeur": "Odoxa pour la presse régionale , Public Sénat et Le Nouvel Obs",
    "debut": "2026-09-24",
    "fin": "2026-10-07",
    "echantillon": 12005,
@@ -9648,7 +9648,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-10-05",
    "fin": "2026-10-08",
    "echantillon": 2004,
@@ -9661,7 +9661,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-10-05",
    "fin": "2026-10-08",
    "echantillon": 2004,
@@ -9674,7 +9674,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "OpinionWay",
+   "sondeur": "OpinionWay pour CNews",
    "debut": "2026-10-13",
    "fin": "2026-10-14",
    "echantillon": 1043,
@@ -9687,7 +9687,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "OpinionWay",
+   "sondeur": "OpinionWay pour CNews",
    "debut": "2026-10-13",
    "fin": "2026-10-14",
    "echantillon": 1043,
@@ -9700,7 +9700,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "OpinionWay",
+   "sondeur": "OpinionWay pour CNews",
    "debut": "2026-10-13",
    "fin": "2026-10-14",
    "echantillon": 1043,
@@ -9713,7 +9713,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "YouGov",
+   "sondeur": "YouGov pour Le HuffPost",
    "debut": "2026-10-12",
    "fin": "2026-10-15",
    "echantillon": 1094,
@@ -9726,7 +9726,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "YouGov",
+   "sondeur": "YouGov pour Le HuffPost",
    "debut": "2026-10-12",
    "fin": "2026-10-15",
    "echantillon": 1094,
@@ -9739,7 +9739,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "YouGov",
+   "sondeur": "YouGov pour Le HuffPost",
    "debut": "2026-10-12",
    "fin": "2026-10-15",
    "echantillon": 1094,
@@ -9752,7 +9752,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "YouGov",
+   "sondeur": "YouGov pour Le HuffPost",
    "debut": "2026-10-12",
    "fin": "2026-10-15",
    "echantillon": 1094,
@@ -9765,7 +9765,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "YouGov",
+   "sondeur": "YouGov pour Le HuffPost",
    "debut": "2026-10-12",
    "fin": "2026-10-15",
    "echantillon": 1094,
@@ -9778,7 +9778,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "YouGov",
+   "sondeur": "YouGov pour Le HuffPost",
    "debut": "2026-10-12",
    "fin": "2026-10-15",
    "echantillon": 1094,
@@ -9791,7 +9791,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-10-14",
    "fin": "2026-10-16",
    "echantillon": 1701,
@@ -9804,7 +9804,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-10-14",
    "fin": "2026-10-16",
    "echantillon": 1701,
@@ -9817,7 +9817,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-10-14",
    "fin": "2026-10-16",
    "echantillon": 1701,
@@ -9830,7 +9830,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
    "debut": "2026-10-17",
    "fin": "2026-10-19",
    "echantillon": 2081,
@@ -9843,7 +9843,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
    "debut": "2026-10-17",
    "fin": "2026-10-19",
    "echantillon": 2081,
@@ -9856,7 +9856,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
    "debut": "2026-10-17",
    "fin": "2026-10-19",
    "echantillon": 2081,
@@ -9869,7 +9869,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
    "debut": "2026-10-17",
    "fin": "2026-10-19",
    "echantillon": 2081,
@@ -9882,7 +9882,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
    "debut": "2026-10-17",
    "fin": "2026-10-19",
    "echantillon": 2081,
@@ -9895,7 +9895,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-10-19",
    "fin": "2026-10-21",
    "echantillon": 2094,
@@ -9908,7 +9908,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-10-19",
    "fin": "2026-10-21",
    "echantillon": 2094,
@@ -9921,7 +9921,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-10-19",
    "fin": "2026-10-21",
    "echantillon": 2094,
@@ -9934,7 +9934,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "OpinionWay",
+   "sondeur": "OpinionWay pour CNews",
    "debut": "2026-10-21",
    "fin": "2026-10-22",
    "echantillon": 973,
@@ -9947,7 +9947,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "OpinionWay",
+   "sondeur": "OpinionWay pour CNews",
    "debut": "2026-10-21",
    "fin": "2026-10-22",
    "echantillon": 973,
@@ -9960,7 +9960,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "OpinionWay",
+   "sondeur": "OpinionWay pour CNews",
    "debut": "2026-10-21",
    "fin": "2026-10-22",
    "echantillon": 973,
@@ -9973,7 +9973,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-11-03",
    "fin": "2026-11-05",
    "echantillon": 2101,
@@ -9986,7 +9986,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-11-03",
    "fin": "2026-11-05",
    "echantillon": 2101,
@@ -9999,7 +9999,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-11-03",
    "fin": "2026-11-05",
    "echantillon": 2101,
@@ -10012,7 +10012,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "OpinionWay",
+   "sondeur": "OpinionWay pour CNews",
    "debut": "2026-11-10",
    "fin": "2026-11-12",
    "echantillon": 964,
@@ -10025,7 +10025,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "OpinionWay",
+   "sondeur": "OpinionWay pour CNews",
    "debut": "2026-11-10",
    "fin": "2026-11-12",
    "echantillon": 964,
@@ -10038,7 +10038,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "OpinionWay",
+   "sondeur": "OpinionWay pour CNews",
    "debut": "2026-11-10",
    "fin": "2026-11-12",
    "echantillon": 964,
@@ -10051,7 +10051,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-11-12",
    "fin": "2026-11-13",
    "echantillon": 1500,
@@ -10064,7 +10064,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-11-12",
    "fin": "2026-11-13",
    "echantillon": 1500,
@@ -10077,7 +10077,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-11-12",
    "fin": "2026-11-13",
    "echantillon": 1500,
@@ -10090,7 +10090,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "YouGov",
+   "sondeur": "YouGov pour Le HuffPost",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
    "echantillon": 952,
@@ -10103,7 +10103,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "YouGov",
+   "sondeur": "YouGov pour Le HuffPost",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
    "echantillon": 952,
@@ -10116,7 +10116,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "YouGov",
+   "sondeur": "YouGov pour Le HuffPost",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
    "echantillon": 952,
@@ -10129,7 +10129,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "YouGov",
+   "sondeur": "YouGov pour Le HuffPost",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
    "echantillon": 952,
@@ -10142,7 +10142,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "YouGov",
+   "sondeur": "YouGov pour Le HuffPost",
    "debut": "2026-11-12",
    "fin": "2026-11-17",
    "echantillon": 952,
@@ -10155,7 +10155,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-11-18",
    "fin": "2026-11-19",
    "echantillon": 1208,
@@ -10168,7 +10168,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "OpinonWay",
+   "sondeur": "OpinonWay pour CNews",
    "debut": "2026-11-25",
    "fin": "2026-11-26",
    "echantillon": 912,
@@ -10181,7 +10181,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "OpinonWay",
+   "sondeur": "OpinonWay pour CNews",
    "debut": "2026-11-25",
    "fin": "2026-11-26",
    "echantillon": 912,
@@ -10194,7 +10194,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "OpinonWay",
+   "sondeur": "OpinonWay pour CNews",
    "debut": "2026-11-25",
    "fin": "2026-11-26",
    "echantillon": 912,
@@ -10207,7 +10207,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "OpinonWay",
+   "sondeur": "OpinonWay pour CNews",
    "debut": "2026-11-25",
    "fin": "2026-11-26",
    "echantillon": 912,
@@ -10220,7 +10220,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
@@ -10233,7 +10233,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
@@ -10246,7 +10246,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
@@ -10259,7 +10259,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
@@ -10272,7 +10272,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
@@ -10285,7 +10285,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
    "debut": "2026-11-27",
    "fin": "2026-11-30",
    "echantillon": 1694,
@@ -10298,7 +10298,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Odoxa",
+   "sondeur": "Odoxa pour la presse régionale , Public Sénat et Le Nouvel Obs",
    "debut": "2026-12-02",
    "fin": "2026-12-03",
    "echantillon": 2103,
@@ -10311,7 +10311,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Odoxa",
+   "sondeur": "Odoxa pour la presse régionale , Public Sénat et Le Nouvel Obs",
    "debut": "2026-12-02",
    "fin": "2026-12-03",
    "echantillon": 1302,
@@ -10324,7 +10324,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 , RTL et L'Express",
    "debut": "2026-12-02",
    "fin": "2026-12-03",
    "echantillon": 2103,
@@ -10337,7 +10337,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Odoxa",
+   "sondeur": "Odoxa pour la presse régionale , Public Sénat et Le Nouvel Obs",
    "debut": "2026-12-02",
    "fin": "2026-12-03",
    "echantillon": 1302,
@@ -10350,7 +10350,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris",
+   "sondeur": "Harris pour M6 et RTL",
    "debut": "2026-12-02",
    "fin": "2026-12-03",
    "echantillon": 2103,
@@ -10363,7 +10363,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Odoxa",
+   "sondeur": "Odoxa pour la presse régionale , Public Sénat et Le Nouvel Obs",
    "debut": "2026-12-02",
    "fin": "2026-12-03",
    "echantillon": 1302,
@@ -10376,7 +10376,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI et Sud Radio",
    "debut": "2026-12-07",
    "fin": "2026-12-09",
    "echantillon": 1884,
@@ -10389,7 +10389,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI et Sud Radio",
    "debut": "2026-12-07",
    "fin": "2026-12-09",
    "echantillon": 1884,
@@ -10402,7 +10402,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI et Sud Radio",
    "debut": "2026-12-07",
    "fin": "2026-12-09",
    "echantillon": 1884,
@@ -10415,7 +10415,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Ifop",
+   "sondeur": "Ifop pour LCI et Sud Radio",
    "debut": "2026-12-07",
    "fin": "2026-12-09",
    "echantillon": 1884,
@@ -10428,7 +10428,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-12-10",
    "fin": "2026-12-11",
    "echantillon": 1420,
@@ -10441,7 +10441,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-12-10",
    "fin": "2026-12-11",
    "echantillon": 1420,
@@ -10454,7 +10454,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-12-10",
    "fin": "2026-12-11",
    "echantillon": 1420,
@@ -10467,7 +10467,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Elabe",
+   "sondeur": "Elabe pour BFM TV et La Tribune Dimanche",
    "debut": "2026-12-10",
    "fin": "2026-12-11",
    "echantillon": 1420,
@@ -10583,7 +10583,7 @@
   },
   {
    "date": "2026-12-13",
-   "texte": "Marine Tondelier, secrétaire nationale des Écologistes (LE), retire sa candidature en faveur de Jean-Luc Mélenchon, suite à l'accord avec La France insoumise (LFI), approuvé par les militants de LE"
+   "texte": "Marine Tondelier, secrétaire nationale des Écologistes (LE), retire sa candidature en faveur de Jean-Luc Mélenchon, suite à l'accord avec La France insoumise (LFI), approuvé par les militants écologistes"
   }
  ]
 }
