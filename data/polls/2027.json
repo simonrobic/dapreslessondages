@@ -3,7 +3,7 @@
  "date_premier_tour": "2027-04-18",
  "date_second_tour": "2027-05-02",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
- "source_revision": 242342296,
+ "source_revision": 242364538,
  "recupere_le": "2026-12-16",
  "licence": "CC BY-SA 4.0 — contributeurs de Wikipédia",
  "ajouts": {
@@ -7160,10 +7160,10 @@
     "Nicolas Dupont-Aignan": 2.0,
     "Marine Le Pen": 27.0,
     "Éric Zemmour": 2.0,
+    "Teddy Riner": 2.0,
     "François Asselineau": 1.0,
     "Christine Lagarde": 8.0,
     "Natacha Polony": 2.5,
-    "Teddy Riner": 2.0,
     "François Ruffin": 1.5
    },
    "section": "Octobre-décembre 2026",
@@ -7188,8 +7188,8 @@
     "Nicolas Dupont-Aignan": 2.0,
     "Marine Le Pen": 31.0,
     "Éric Zemmour": 3.0,
-    "Karim Bouamrane": 0.5,
-    "Teddy Riner": 4.0
+    "Teddy Riner": 4.0,
+    "Karim Bouamrane": 0.5
    },
    "section": "Octobre-décembre 2026",
    "total_brut": 100.5
@@ -7346,8 +7346,8 @@
     "Nicolas Dupont-Aignan": 2.0,
     "Marine Le Pen": 31.0,
     "Éric Zemmour": 3.0,
-    "Natacha Polony": 1.5,
-    "Teddy Riner": 4.5
+    "Teddy Riner": 4.5,
+    "Natacha Polony": 1.5
    },
    "section": "Octobre-décembre 2026",
    "total_brut": 100.0
@@ -7372,8 +7372,8 @@
     "Nicolas Dupont-Aignan": 1.5,
     "Marine Le Pen": 32.0,
     "Éric Zemmour": 3.0,
-    "Natacha Polony": 1.0,
     "Teddy Riner": 4.0,
+    "Natacha Polony": 1.0,
     "François Ruffin": 2.0
    },
    "section": "Octobre-décembre 2026",
@@ -7717,8 +7717,8 @@
     "Nicolas Dupont-Aignan": 2.0,
     "Marine Le Pen": 33.0,
     "Éric Zemmour": 3.0,
-    "Karim Bouamrane": 0.5,
-    "Teddy Riner": 2.0
+    "Teddy Riner": 2.0,
+    "Karim Bouamrane": 0.5
    },
    "section": "Octobre-décembre 2026",
    "total_brut": 100.5
@@ -7828,9 +7828,9 @@
     "Nicolas Dupont-Aignan": 2.0,
     "Marine Le Pen": 28.5,
     "Éric Zemmour": 2.0,
+    "Teddy Riner": 2.0,
     "François Asselineau": 1.5,
-    "Natacha Polony": 2.0,
-    "Teddy Riner": 2.0
+    "Natacha Polony": 2.0
    },
    "section": "Octobre-décembre 2026",
    "total_brut": 100.0
@@ -7855,9 +7855,9 @@
     "Nicolas Dupont-Aignan": 1.5,
     "Marine Le Pen": 34.0,
     "Éric Zemmour": 2.0,
+    "Teddy Riner": 1.5,
     "Karim Bouamrane": 0.0,
-    "Natacha Polony": 1.0,
-    "Teddy Riner": 1.5
+    "Natacha Polony": 1.0
    },
    "section": "Octobre-décembre 2026",
    "total_brut": 100.0
@@ -8211,8 +8211,8 @@
     "Nicolas Dupont-Aignan": 2.0,
     "Marine Le Pen": 29.5,
     "Éric Zemmour": 3.0,
-    "Natacha Polony": 1.0,
-    "Teddy Riner": 1.5
+    "Teddy Riner": 1.5,
+    "Natacha Polony": 1.0
    },
    "section": "Octobre-décembre 2026",
    "total_brut": 100.0
@@ -8400,8 +8400,8 @@
     "Nicolas Dupont-Aignan": 1.5,
     "Marine Le Pen": 31.0,
     "Éric Zemmour": 3.0,
-    "Natacha Polony": 1.0,
-    "Teddy Riner": 1.5
+    "Teddy Riner": 1.5,
+    "Natacha Polony": 1.0
    },
    "section": "Octobre-décembre 2026",
    "total_brut": 100.0
@@ -8508,8 +8508,8 @@
     "Nicolas Dupont-Aignan": 3.0,
     "Marine Le Pen": 30.0,
     "Éric Zemmour": 3.0,
-    "Natacha Polony": 1.5,
-    "Teddy Riner": 1.5
+    "Teddy Riner": 1.5,
+    "Natacha Polony": 1.5
    },
    "section": "Octobre-décembre 2026",
    "total_brut": 100.0
@@ -8597,7 +8597,7 @@
    "debut": "2026-12-14",
    "fin": "2026-12-15",
    "echantillon": 1032,
-   "source": "https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 19.0,
@@ -10508,7 +10508,7 @@
    "debut": "2026-12-14",
    "fin": "2026-12-15",
    "echantillon": 1001,
-   "source": "https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
    "scores": {
     "Raphaël Glucksmann": 45.0,
     "Marine Le Pen": 55.0
@@ -10521,7 +10521,7 @@
    "debut": "2026-12-14",
    "fin": "2026-12-15",
    "echantillon": 1001,
-   "source": "https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
    "scores": {
     "David Lisnard": 51.0,
     "Marine Le Pen": 49.0
@@ -10534,7 +10534,7 @@
    "debut": "2026-12-14",
    "fin": "2026-12-15",
    "echantillon": 1001,
-   "source": "https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf",
    "scores": {
     "Jean-Luc Mélenchon": 32.0,
     "Marine Le Pen": 68.0
