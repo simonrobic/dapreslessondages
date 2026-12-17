@@ -3,7 +3,7 @@
  "date_premier_tour": "2027-04-18",
  "date_second_tour": "2027-05-02",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
- "source_revision": 242377132,
+ "source_revision": 242388917,
  "recupere_le": "2026-12-17",
  "licence": "CC BY-SA 4.0 — contributeurs de Wikipédia",
  "ajouts": {
@@ -8617,6 +8617,140 @@
    "total_brut": 100.5
   },
   {
+   "sondeur": "YouGov pour Le HuffPost",
+   "debut": "2026-12-09",
+   "fin": "2026-12-15",
+   "echantillon": 1045,
+   "source": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "scores": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 13.0,
+    "Fabien Roussel": 2.0,
+    "Marine Tondelier": 2.0,
+    "Raphaël Glucksmann": 12.0,
+    "Gabriel Attal": 3.0,
+    "Édouard Philippe": 6.0,
+    "Dominique de Villepin": 2.0,
+    "Bruno Retailleau": 4.0,
+    "David Lisnard": 14.0,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 32.0,
+    "Éric Zemmour": 4.0,
+    "Teddy Riner": 1.0,
+    "Natacha Polony": 1.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 99.0
+  },
+  {
+   "sondeur": "YouGov pour Le HuffPost",
+   "debut": "2026-12-09",
+   "fin": "2026-12-15",
+   "echantillon": 1045,
+   "source": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "scores": {
+    "Nathalie Arthaud": 2.0,
+    "Jean-Luc Mélenchon": 14.0,
+    "Fabien Roussel": 3.0,
+    "Marine Tondelier": 2.0,
+    "Raphaël Glucksmann": 12.0,
+    "Édouard Philippe": 7.0,
+    "Dominique de Villepin": 4.0,
+    "David Lisnard": 17.0,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 33.0,
+    "Éric Zemmour": 4.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "YouGov pour Le HuffPost",
+   "debut": "2026-12-09",
+   "fin": "2026-12-15",
+   "echantillon": 1045,
+   "source": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "scores": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 16.0,
+    "Fabien Roussel": 3.0,
+    "Raphaël Glucksmann": 14.0,
+    "Dominique de Villepin": 5.0,
+    "David Lisnard": 20.0,
+    "Nicolas Dupont-Aignan": 3.0,
+    "Marine Le Pen": 35.0,
+    "Éric Zemmour": 4.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 101.0
+  },
+  {
+   "sondeur": "YouGov pour Le HuffPost",
+   "debut": "2026-12-09",
+   "fin": "2026-12-15",
+   "echantillon": 1045,
+   "source": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "scores": {
+    "Nathalie Arthaud": 2.0,
+    "Jean-Luc Mélenchon": 16.0,
+    "Fabien Roussel": 3.0,
+    "Raphaël Glucksmann": 15.0,
+    "Édouard Philippe": 12.0,
+    "Dominique de Villepin": 5.0,
+    "Nicolas Dupont-Aignan": 4.0,
+    "Marine Le Pen": 39.0,
+    "Éric Zemmour": 5.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 101.0
+  },
+  {
+   "sondeur": "YouGov pour Le HuffPost",
+   "debut": "2026-12-09",
+   "fin": "2026-12-15",
+   "echantillon": 1045,
+   "source": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "scores": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 15.0,
+    "Fabien Roussel": 3.0,
+    "Marine Tondelier": 3.0,
+    "Raphaël Glucksmann": 12.0,
+    "Gabriel Attal": 5.0,
+    "Dominique de Villepin": 3.0,
+    "David Lisnard": 18.0,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 34.0,
+    "Éric Zemmour": 4.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "YouGov pour Le HuffPost",
+   "debut": "2026-12-09",
+   "fin": "2026-12-15",
+   "echantillon": 1045,
+   "source": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "scores": {
+    "Nathalie Arthaud": 2.0,
+    "Jean-Luc Mélenchon": 15.0,
+    "Fabien Roussel": 3.0,
+    "Marine Tondelier": 2.0,
+    "Raphaël Glucksmann": 12.0,
+    "Gabriel Attal": 4.0,
+    "Édouard Philippe": 5.0,
+    "Dominique de Villepin": 2.0,
+    "Bruno Retailleau": 4.0,
+    "David Lisnard": 15.0,
+    "Nicolas Dupont-Aignan": 3.0,
+    "Marine Le Pen": 31.0,
+    "Éric Zemmour": 3.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 101.0
+  },
+  {
    "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
    "debut": "2026-12-14",
    "fin": "2026-12-16",
@@ -10588,6 +10722,19 @@
    "total_brut": 100.0
   },
   {
+   "sondeur": "YouGov pour Le HuffPost",
+   "debut": "2026-12-09",
+   "fin": "2026-12-15",
+   "echantillon": 1045,
+   "source": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "scores": {
+    "Gabriel Attal": 40.0,
+    "Marine Le Pen": 60.0
+   },
+   "section": "Hypothèse Attal – Le Pen",
+   "total_brut": 100.0
+  },
+  {
    "sondeur": "OpinonWay pour CNews",
    "debut": "2026-12-14",
    "fin": "2026-12-15",
@@ -10596,6 +10743,19 @@
    "scores": {
     "Raphaël Glucksmann": 45.0,
     "Marine Le Pen": 55.0
+   },
+   "section": "Hypothèse Glucksmann – Le Pen",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "YouGov pour Le HuffPost",
+   "debut": "2026-12-09",
+   "fin": "2026-12-15",
+   "echantillon": 1045,
+   "source": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "scores": {
+    "Raphaël Glucksmann": 44.0,
+    "Marine Le Pen": 56.0
    },
    "section": "Hypothèse Glucksmann – Le Pen",
    "total_brut": 100.0
@@ -10614,6 +10774,19 @@
    "total_brut": 100.0
   },
   {
+   "sondeur": "YouGov pour Le HuffPost",
+   "debut": "2026-12-09",
+   "fin": "2026-12-15",
+   "echantillon": 1045,
+   "source": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "scores": {
+    "David Lisnard": 47.0,
+    "Marine Le Pen": 53.0
+   },
+   "section": "Hypothèse Lisnard – Le Pen",
+   "total_brut": 100.0
+  },
+  {
    "sondeur": "OpinonWay pour CNews",
    "debut": "2026-12-14",
    "fin": "2026-12-15",
@@ -10624,6 +10797,45 @@
     "Marine Le Pen": 68.0
    },
    "section": "Hypothèse Mélenchon – Le Pen",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "YouGov pour Le HuffPost",
+   "debut": "2026-12-09",
+   "fin": "2026-12-15",
+   "echantillon": 1045,
+   "source": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "scores": {
+    "Jean-Luc Mélenchon": 33.0,
+    "Marine Le Pen": 67.0
+   },
+   "section": "Hypothèse Mélenchon – Le Pen",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "YouGov pour Le HuffPost",
+   "debut": "2026-12-09",
+   "fin": "2026-12-15",
+   "echantillon": 1045,
+   "source": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "scores": {
+    "Édouard Philippe": 42.0,
+    "Marine Le Pen": 58.0
+   },
+   "section": "Hypothèse Philippe – Le Pen",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "YouGov pour Le HuffPost",
+   "debut": "2026-12-09",
+   "fin": "2026-12-15",
+   "echantillon": 1045,
+   "source": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "scores": {
+    "Jean-Luc Mélenchon": 38.0,
+    "Édouard Philippe": 62.0
+   },
+   "section": "Hypothèse Mélenchon – Philippe",
    "total_brut": 100.0
   },
   {
