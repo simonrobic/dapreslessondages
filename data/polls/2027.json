@@ -3,8 +3,8 @@
  "date_premier_tour": "2027-04-18",
  "date_second_tour": "2027-05-02",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
- "source_revision": 242364538,
- "recupere_le": "2026-12-16",
+ "source_revision": 242377132,
+ "recupere_le": "2026-12-17",
  "licence": "CC BY-SA 4.0 — contributeurs de Wikipédia",
  "ajouts": {
   "fichier": "data/polls/2027-ajouts.json",
@@ -8615,6 +8615,90 @@
    },
    "section": "Octobre-décembre 2026",
    "total_brut": 100.5
+  },
+  {
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
+   "debut": "2026-12-14",
+   "fin": "2026-12-16",
+   "echantillon": 1605,
+   "source": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+   "scores": {
+    "Nathalie Arthaud": 0.5,
+    "Jean-Luc Mélenchon": 19.0,
+    "Fabien Roussel": 2.0,
+    "Raphaël Glucksmann": 11.5,
+    "Gabriel Attal": 3.0,
+    "Édouard Philippe": 6.0,
+    "Dominique de Villepin": 1.5,
+    "Bruno Retailleau": 2.5,
+    "David Lisnard": 17.0,
+    "Nicolas Dupont-Aignan": 1.0,
+    "Marine Le Pen": 31.5,
+    "Éric Zemmour": 2.5,
+    "Teddy Riner": 1.0,
+    "Natacha Polony": 1.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
+   "debut": "2026-12-14",
+   "fin": "2026-12-16",
+   "echantillon": 1605,
+   "source": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+   "scores": {
+    "Nathalie Arthaud": 0.0,
+    "Jean-Luc Mélenchon": 20.0,
+    "Fabien Roussel": 2.5,
+    "Raphaël Glucksmann": 12.0,
+    "Édouard Philippe": 8.0,
+    "Dominique de Villepin": 2.0,
+    "David Lisnard": 18.5,
+    "Nicolas Dupont-Aignan": 1.0,
+    "Marine Le Pen": 33.0,
+    "Éric Zemmour": 3.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
+   "debut": "2026-12-14",
+   "fin": "2026-12-16",
+   "echantillon": 1605,
+   "source": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+   "scores": {
+    "Nathalie Arthaud": 0.5,
+    "Jean-Luc Mélenchon": 21.5,
+    "Fabien Roussel": 3.0,
+    "Raphaël Glucksmann": 15.5,
+    "Édouard Philippe": 16.5,
+    "Nicolas Dupont-Aignan": 2.5,
+    "Marine Le Pen": 35.5,
+    "Éric Zemmour": 5.0
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
+   "debut": "2026-12-14",
+   "fin": "2026-12-16",
+   "echantillon": 1605,
+   "source": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+   "scores": {
+    "Nathalie Arthaud": 0.0,
+    "Jean-Luc Mélenchon": 21.5,
+    "Fabien Roussel": 3.0,
+    "Raphaël Glucksmann": 15.0,
+    "David Lisnard": 23.0,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 33.0,
+    "Éric Zemmour": 2.5
+   },
+   "section": "Octobre-décembre 2026",
+   "total_brut": 100.0
   }
  ],
  "second_tour": [
@@ -10540,6 +10624,58 @@
     "Marine Le Pen": 68.0
    },
    "section": "Hypothèse Mélenchon – Le Pen",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
+   "debut": "2026-12-14",
+   "fin": "2026-12-16",
+   "echantillon": 1605,
+   "source": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+   "scores": {
+    "Raphaël Glucksmann": 45.0,
+    "Marine Le Pen": 55.0
+   },
+   "section": "Hypothèse Glucksmann – Le Pen",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
+   "debut": "2026-12-14",
+   "fin": "2026-12-16",
+   "echantillon": 1605,
+   "source": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+   "scores": {
+    "David Lisnard": 49.0,
+    "Marine Le Pen": 51.0
+   },
+   "section": "Hypothèse Lisnard – Le Pen",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
+   "debut": "2026-12-14",
+   "fin": "2026-12-16",
+   "echantillon": 1605,
+   "source": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+   "scores": {
+    "Jean-Luc Mélenchon": 34.0,
+    "Marine Le Pen": 66.0
+   },
+   "section": "Hypothèse Mélenchon – Le Pen",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Ifop pour LCI , Le Figaro et Sud Radio",
+   "debut": "2026-12-14",
+   "fin": "2026-12-16",
+   "echantillon": 1605,
+   "source": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+   "scores": {
+    "Édouard Philippe": 43.0,
+    "Marine Le Pen": 57.0
+   },
+   "section": "Hypothèse Philippe – Le Pen",
    "total_brut": 100.0
   }
  ],
