@@ -3,8 +3,8 @@
  "date_premier_tour": "2027-04-18",
  "date_second_tour": "2027-05-02",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
- "source_revision": 242421972,
- "recupere_le": "2026-12-18",
+ "source_revision": 242513967,
+ "recupere_le": "2026-12-20",
  "licence": "CC BY-SA 4.0 — contributeurs de Wikipédia",
  "ajouts": {
   "fichier": "data/polls/2027-ajouts.json",
@@ -8833,6 +8833,76 @@
    },
    "section": "Décembre 2026",
    "total_brut": 100.0
+  },
+  {
+   "sondeur": "Harris pour M6 , RTL et L'Express",
+   "debut": "2026-12-15",
+   "fin": "2026-12-17",
+   "echantillon": 2059,
+   "source": "https://www.rtl.fr/actu/politique/sondage-rtl-presidentielle-2027-melenchon-en-legere-progression-et-lisnard-solide-les-candidats-au-coude-a-coude-pour-le-second-tour-7900709381",
+   "scores": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 19.0,
+    "Fabien Roussel": 1.0,
+    "Raphaël Glucksmann": 10.0,
+    "Gabriel Attal": 5.0,
+    "Édouard Philippe": 6.0,
+    "Dominique de Villepin": 2.0,
+    "Bruno Retailleau": 3.0,
+    "David Lisnard": 17.0,
+    "Nicolas Dupont-Aignan": 1.0,
+    "Marine Le Pen": 31.0,
+    "Éric Zemmour": 3.0,
+    "Teddy Riner": 1.0
+   },
+   "section": "Décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Harris pour M6 , RTL et L'Express",
+   "debut": "2026-12-15",
+   "fin": "2026-12-17",
+   "echantillon": 2059,
+   "source": "https://www.rtl.fr/actu/politique/sondage-rtl-presidentielle-2027-melenchon-en-legere-progression-et-lisnard-solide-les-candidats-au-coude-a-coude-pour-le-second-tour-7900709381",
+   "scores": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 19.0,
+    "Fabien Roussel": 2.0,
+    "Raphaël Glucksmann": 10.0,
+    "Édouard Philippe": 8.0,
+    "Dominique de Villepin": 2.0,
+    "Bruno Retailleau": 3.0,
+    "David Lisnard": 18.0,
+    "Nicolas Dupont-Aignan": 1.0,
+    "Marine Le Pen": 31.0,
+    "Éric Zemmour": 4.0,
+    "Teddy Riner": 1.0
+   },
+   "section": "Décembre 2026",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Harris pour M6 , RTL et L'Express",
+   "debut": "2026-12-15",
+   "fin": "2026-12-17",
+   "echantillon": 2059,
+   "source": "https://www.rtl.fr/actu/politique/sondage-rtl-presidentielle-2027-melenchon-en-legere-progression-et-lisnard-solide-les-candidats-au-coude-a-coude-pour-le-second-tour-7900709381",
+   "scores": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 18.0,
+    "Fabien Roussel": 2.0,
+    "Raphaël Glucksmann": 11.0,
+    "Gabriel Attal": 6.0,
+    "Dominique de Villepin": 2.0,
+    "Bruno Retailleau": 4.0,
+    "David Lisnard": 18.0,
+    "Nicolas Dupont-Aignan": 1.0,
+    "Marine Le Pen": 32.0,
+    "Éric Zemmour": 4.0,
+    "Teddy Riner": 1.0
+   },
+   "section": "Décembre 2026",
+   "total_brut": 100.0
   }
  ],
  "second_tour": [
@@ -10888,6 +10958,32 @@
     "Marine Le Pen": 57.0
    },
    "section": "Hypothèse Philippe – Le Pen",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Harris pour M6 , RTL et L'Express",
+   "debut": "2026-12-15",
+   "fin": "2026-12-17",
+   "echantillon": 2059,
+   "source": "https://www.cnews.fr/france/2026-12-20/presidentielle-2027-jean-luc-melenchon-et-david-lisnard-se-talonnent-pour-acceder",
+   "scores": {
+    "David Lisnard": 50.0,
+    "Marine Le Pen": 50.0
+   },
+   "section": "Hypothèse Lisnard – Le Pen",
+   "total_brut": 100.0
+  },
+  {
+   "sondeur": "Harris pour M6 , RTL et L'Express",
+   "debut": "2026-12-15",
+   "fin": "2026-12-17",
+   "echantillon": 2059,
+   "source": "https://www.cnews.fr/france/2026-12-20/presidentielle-2027-jean-luc-melenchon-et-david-lisnard-se-talonnent-pour-acceder",
+   "scores": {
+    "Jean-Luc Mélenchon": 34.0,
+    "Marine Le Pen": 66.0
+   },
+   "section": "Hypothèse Mélenchon – Le Pen",
    "total_brut": 100.0
   }
  ],
