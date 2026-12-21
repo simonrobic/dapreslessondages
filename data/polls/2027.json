@@ -3,8 +3,8 @@
  "date_premier_tour": "2027-04-18",
  "date_second_tour": "2027-05-02",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
- "source_revision": 242513967,
- "recupere_le": "2026-12-20",
+ "source_revision": 242557558,
+ "recupere_le": "2026-12-21",
  "licence": "CC BY-SA 4.0 — contributeurs de Wikipédia",
  "ajouts": {
   "fichier": "data/polls/2027-ajouts.json",
@@ -8621,7 +8621,7 @@
    "debut": "2026-12-09",
    "fin": "2026-12-15",
    "echantillon": 1045,
-   "source": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 13.0,
@@ -8647,7 +8647,7 @@
    "debut": "2026-12-09",
    "fin": "2026-12-15",
    "echantillon": 1045,
-   "source": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 2.0,
     "Jean-Luc Mélenchon": 14.0,
@@ -8669,7 +8669,7 @@
    "debut": "2026-12-09",
    "fin": "2026-12-15",
    "echantillon": 1045,
-   "source": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 16.0,
@@ -8689,7 +8689,7 @@
    "debut": "2026-12-09",
    "fin": "2026-12-15",
    "echantillon": 1045,
-   "source": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 2.0,
     "Jean-Luc Mélenchon": 16.0,
@@ -8709,7 +8709,7 @@
    "debut": "2026-12-09",
    "fin": "2026-12-15",
    "echantillon": 1045,
-   "source": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 15.0,
@@ -8731,7 +8731,7 @@
    "debut": "2026-12-09",
    "fin": "2026-12-15",
    "echantillon": 1045,
-   "source": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 2.0,
     "Jean-Luc Mélenchon": 15.0,
@@ -8755,7 +8755,7 @@
    "debut": "2026-12-14",
    "fin": "2026-12-16",
    "echantillon": 1605,
-   "source": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 19.0,
@@ -8780,7 +8780,7 @@
    "debut": "2026-12-14",
    "fin": "2026-12-16",
    "echantillon": 1605,
-   "source": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.0,
     "Jean-Luc Mélenchon": 20.0,
@@ -8801,7 +8801,7 @@
    "debut": "2026-12-14",
    "fin": "2026-12-16",
    "echantillon": 1605,
-   "source": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 21.5,
@@ -8820,7 +8820,7 @@
    "debut": "2026-12-14",
    "fin": "2026-12-16",
    "echantillon": 1605,
-   "source": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 0.0,
     "Jean-Luc Mélenchon": 21.5,
@@ -8839,7 +8839,7 @@
    "debut": "2026-12-15",
    "fin": "2026-12-17",
    "echantillon": 2059,
-   "source": "https://www.rtl.fr/actu/politique/sondage-rtl-presidentielle-2027-melenchon-en-legere-progression-et-lisnard-solide-les-candidats-au-coude-a-coude-pour-le-second-tour-7900709381",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 19.0,
@@ -8863,7 +8863,7 @@
    "debut": "2026-12-15",
    "fin": "2026-12-17",
    "echantillon": 2059,
-   "source": "https://www.rtl.fr/actu/politique/sondage-rtl-presidentielle-2027-melenchon-en-legere-progression-et-lisnard-solide-les-candidats-au-coude-a-coude-pour-le-second-tour-7900709381",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 19.0,
@@ -8886,7 +8886,7 @@
    "debut": "2026-12-15",
    "fin": "2026-12-17",
    "echantillon": 2059,
-   "source": "https://www.rtl.fr/actu/politique/sondage-rtl-presidentielle-2027-melenchon-en-legere-progression-et-lisnard-solide-les-candidats-au-coude-a-coude-pour-le-second-tour-7900709381",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf",
    "scores": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 18.0,
@@ -10796,7 +10796,7 @@
    "debut": "2026-12-09",
    "fin": "2026-12-15",
    "echantillon": 1045,
-   "source": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
    "scores": {
     "Gabriel Attal": 40.0,
     "Marine Le Pen": 60.0
@@ -10822,7 +10822,7 @@
    "debut": "2026-12-09",
    "fin": "2026-12-15",
    "echantillon": 1045,
-   "source": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
    "scores": {
     "Raphaël Glucksmann": 44.0,
     "Marine Le Pen": 56.0
@@ -10848,7 +10848,7 @@
    "debut": "2026-12-09",
    "fin": "2026-12-15",
    "echantillon": 1045,
-   "source": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
    "scores": {
     "David Lisnard": 47.0,
     "Marine Le Pen": 53.0
@@ -10874,7 +10874,7 @@
    "debut": "2026-12-09",
    "fin": "2026-12-15",
    "echantillon": 1045,
-   "source": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
    "scores": {
     "Jean-Luc Mélenchon": 33.0,
     "Marine Le Pen": 67.0
@@ -10887,7 +10887,7 @@
    "debut": "2026-12-09",
    "fin": "2026-12-15",
    "echantillon": 1045,
-   "source": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
    "scores": {
     "Édouard Philippe": 42.0,
     "Marine Le Pen": 58.0
@@ -10900,7 +10900,7 @@
    "debut": "2026-12-09",
    "fin": "2026-12-15",
    "echantillon": 1045,
-   "source": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf",
    "scores": {
     "Jean-Luc Mélenchon": 38.0,
     "Édouard Philippe": 62.0
@@ -10913,7 +10913,7 @@
    "debut": "2026-12-14",
    "fin": "2026-12-16",
    "echantillon": 1605,
-   "source": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
    "scores": {
     "Raphaël Glucksmann": 45.0,
     "Marine Le Pen": 55.0
@@ -10926,7 +10926,7 @@
    "debut": "2026-12-14",
    "fin": "2026-12-16",
    "echantillon": 1605,
-   "source": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
    "scores": {
     "David Lisnard": 49.0,
     "Marine Le Pen": 51.0
@@ -10939,7 +10939,7 @@
    "debut": "2026-12-14",
    "fin": "2026-12-16",
    "echantillon": 1605,
-   "source": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
    "scores": {
     "Jean-Luc Mélenchon": 34.0,
     "Marine Le Pen": 66.0
@@ -10952,7 +10952,7 @@
    "debut": "2026-12-14",
    "fin": "2026-12-16",
    "echantillon": 1605,
-   "source": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf",
    "scores": {
     "Édouard Philippe": 43.0,
     "Marine Le Pen": 57.0
@@ -10965,7 +10965,7 @@
    "debut": "2026-12-15",
    "fin": "2026-12-17",
    "echantillon": 2059,
-   "source": "https://www.cnews.fr/france/2026-12-20/presidentielle-2027-jean-luc-melenchon-et-david-lisnard-se-talonnent-pour-acceder",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf",
    "scores": {
     "David Lisnard": 50.0,
     "Marine Le Pen": 50.0
@@ -10978,7 +10978,7 @@
    "debut": "2026-12-15",
    "fin": "2026-12-17",
    "echantillon": 2059,
-   "source": "https://www.cnews.fr/france/2026-12-20/presidentielle-2027-jean-luc-melenchon-et-david-lisnard-se-talonnent-pour-acceder",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf",
    "scores": {
     "Jean-Luc Mélenchon": 34.0,
     "Marine Le Pen": 66.0
