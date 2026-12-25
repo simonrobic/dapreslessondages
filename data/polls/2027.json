@@ -3,8 +3,8 @@
  "date_premier_tour": "2027-04-18",
  "date_second_tour": "2027-05-02",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
- "source_revision": 242626625,
- "recupere_le": "2026-12-23",
+ "source_revision": 242684719,
+ "recupere_le": "2026-12-25",
  "licence": "CC BY-SA 4.0 — contributeurs de Wikipédia",
  "ajouts": {
   "fichier": "data/polls/2027-ajouts.json",
@@ -9275,7 +9275,7 @@
    "debut": "2026-05-25",
    "fin": "2026-05-27",
    "echantillon": 1744,
-   "source": "https://tolunacorporate.com/wp-content/uploads/2026/05/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-2-M6-RTL-Mai-2026.pdf",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10192-pres-toluna-harris-interactive-29-mai.pdf",
    "scores": {
     "Gabriel Attal": 46.0,
     "Marine Le Pen": 54.0
@@ -9288,7 +9288,7 @@
    "debut": "2026-05-25",
    "fin": "2026-05-27",
    "echantillon": 1744,
-   "source": "https://tolunacorporate.com/wp-content/uploads/2026/05/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-2-M6-RTL-Mai-2026.pdf",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10192-pres-toluna-harris-interactive-29-mai.pdf",
    "scores": {
     "Jean-Luc Mélenchon": 33.0,
     "Marine Le Pen": 67.0
@@ -9301,7 +9301,7 @@
    "debut": "2026-05-25",
    "fin": "2026-05-27",
    "echantillon": 1744,
-   "source": "https://tolunacorporate.com/wp-content/uploads/2026/05/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-2-M6-RTL-Mai-2026.pdf",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10192-pres-toluna-harris-interactive-29-mai.pdf",
    "scores": {
     "Édouard Philippe": 48.0,
     "Marine Le Pen": 52.0
@@ -9314,7 +9314,7 @@
    "debut": "2026-05-25",
    "fin": "2026-05-27",
    "echantillon": 1744,
-   "source": "https://tolunacorporate.com/wp-content/uploads/2026/05/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-2-M6-RTL-Mai-2026.pdf",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10192-pres-toluna-harris-interactive-29-mai.pdf",
    "scores": {
     "Gabriel Attal": 43.0,
     "Jordan Bardella": 57.0
@@ -9327,7 +9327,7 @@
    "debut": "2026-05-25",
    "fin": "2026-05-27",
    "echantillon": 1744,
-   "source": "https://tolunacorporate.com/wp-content/uploads/2026/05/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-2-M6-RTL-Mai-2026.pdf",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10192-pres-toluna-harris-interactive-29-mai.pdf",
    "scores": {
     "Jean-Luc Mélenchon": 32.0,
     "Jordan Bardella": 68.0
@@ -9340,7 +9340,7 @@
    "debut": "2026-05-25",
    "fin": "2026-05-27",
    "echantillon": 1744,
-   "source": "https://tolunacorporate.com/wp-content/uploads/2026/05/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-2-M6-RTL-Mai-2026.pdf",
+   "source": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10192-pres-toluna-harris-interactive-29-mai.pdf",
    "scores": {
     "Édouard Philippe": 46.0,
     "Jordan Bardella": 54.0
@@ -10467,7 +10467,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris pour M6 et RTL",
+   "sondeur": "Harris pour M6 , RTL et L'Express",
    "debut": "2026-11-18",
    "fin": "2026-11-19",
    "echantillon": 1208,
@@ -10662,7 +10662,7 @@
    "total_brut": 100.0
   },
   {
-   "sondeur": "Harris pour M6 et RTL",
+   "sondeur": "Harris pour M6 , RTL et L'Express",
    "debut": "2026-12-02",
    "fin": "2026-12-03",
    "echantillon": 2103,
@@ -11001,14 +11001,6 @@
    "texte": "Philippe Poutou renonce à briguer une quatrième candidature à l'élection présidentielle française"
   },
   {
-   "date": "2025-05-18",
-   "texte": "Bruno Retailleau est élu président des Républicains"
-  },
-  {
-   "date": "2025-06-06",
-   "texte": "Olivier Faure est réélu premier secrétaire du Parti socialiste"
-  },
-  {
    "date": "2025-09-08",
    "texte": "Le gouvernement Bayrou tombe après la non-confiance de l'Assemblée Nationale"
   },
@@ -11077,12 +11069,12 @@
    "texte": "Raphaël Glucksmann, président de Place publique (PP), remporte la primaire socialiste"
   },
   {
-   "date": "2026-11-16",
-   "texte": "Débat présidentiel rassemblant 5 candidats : Attal, Glucksmann, Le Pen, Mélenchon, Retailleau"
+   "date": "2026-11-09",
+   "texte": "Teddy Riner annonce sa candidature"
   },
   {
    "date": "2026-11-20",
-   "texte": "Dominique de Villepin, président de La France humaniste, officialise sa candidature"
+   "texte": "Dominique de Villepin, président de La France humaniste (LFH), officialise sa candidature"
   },
   {
    "date": "2026-11-21",
@@ -11091,6 +11083,10 @@
   {
    "date": "2026-12-13",
    "texte": "Marine Tondelier, secrétaire nationale des Écologistes (LE), retire sa candidature en faveur de Jean-Luc Mélenchon, suite à l'accord avec La France insoumise (LFI), approuvé par les militants écologistes"
+  },
+  {
+   "date": "2026-12-23",
+   "texte": "L’élection présidentielle est avancée d’une semaine. Le premier tour se fera le 11 avril 2027"
   }
  ]
 }
