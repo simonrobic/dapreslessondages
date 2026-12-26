@@ -3,8 +3,8 @@
  "date_premier_tour": "2027-04-18",
  "date_second_tour": "2027-05-02",
  "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l'élection_présidentielle_française_de_2027",
- "source_revision": 242684719,
- "recupere_le": "2026-12-25",
+ "source_revision": 242685876,
+ "recupere_le": "2026-12-26",
  "licence": "CC BY-SA 4.0 — contributeurs de Wikipédia",
  "ajouts": {
   "fichier": "data/polls/2027-ajouts.json",
@@ -11083,10 +11083,6 @@
   {
    "date": "2026-12-13",
    "texte": "Marine Tondelier, secrétaire nationale des Écologistes (LE), retire sa candidature en faveur de Jean-Luc Mélenchon, suite à l'accord avec La France insoumise (LFI), approuvé par les militants écologistes"
-  },
-  {
-   "date": "2026-12-23",
-   "texte": "L’élection présidentielle est avancée d’une semaine. Le premier tour se fera le 11 avril 2027"
   }
  ]
 }
